@@ -580,6 +580,15 @@ button:focus {
   padding: 0 20px;
 }
 
+@media (max-width: 640px) {
+  .publication-timeline {
+    flex-wrap: wrap;
+    min-width: 0;
+    gap: 8px;
+    padding: 0 8px;
+  }
+}
+
 .timeline-year {
   position: relative;
   display: flex;
