@@ -487,9 +487,9 @@ if (window.__unifiedScriptsLoaded) {
             collaborator: "Jean-Hubert Olivier",
           },
           {
-            name: "University of Montana",
-            coords: [46.8625, -113.9851],
-            city: "Missoula, MT, USA",
+            name: "Montana State University (MSU)",
+            coords: [45.6669, -111.0546],
+            city: "Bozeman, MT, USA",
             publications: ["Porphyrin Polymers (2026)"],
             collaborator: "Erik M. Grumstrup",
           },
