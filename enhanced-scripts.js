@@ -394,11 +394,16 @@ if (window.__unifiedScriptsLoaded) {
         // Initialize map centered on USA
         const map = L.map("collaboration-map").setView([39.8283, -98.5795], 4);
 
-        // Add tile layer
-        L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+        // Add tile layer. OSM tile usage policy: use the single
+        // tile.openstreetmap.org host (the a/b/c subdomains are deprecated) and
+        // send the site as Referer. Tiles are blocked (403) when no Referer is
+        // sent, e.g. when index.html is opened straight from disk (file://);
+        // preview locally through a web server instead.
+        L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
           attribution:
             '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
-          maxZoom: 18,
+          maxZoom: 19,
+          referrerPolicy: "strict-origin-when-cross-origin",
         }).addTo(map);
 
         // Collaboration locations
