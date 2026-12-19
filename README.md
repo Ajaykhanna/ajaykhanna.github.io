@@ -1,25 +1,7 @@
----
-layout: default
-title: Ajay Khanna - Computational Chemist
----
+# ajaykhanna.github.io
 
-# Ajay Khanna
+Personal site of Ajay Khanna, computational chemist and machine learning scientist at Los Alamos National Laboratory (ML interatomic potentials, graph neural networks, molecular dynamics, drug and materials discovery).
 
-**Ph.D. in Computational Chemistry**  
-University of California, Merced
+Live site: https://ajaykhanna.github.io/
 
-Welcome to my portfolio repository! This repository contains a collection of my work, projects, and research in the field of computational chemistry. Feel free to explore and reach out if you have any questions or collaboration opportunities.
-
-## [Live Portfolio](https://ajaykhanna.github.io/)
-
-## Recent Updates
-
-### Featured Publications Enhancement
-- **Vertical Timeline**: Visual publication history with colored nodes by year
-- **Collapsible View**: First 3 publications visible; expand to view all
-- **Smooth Animations**: Professional expand/collapse transitions with rotating arrow icon
-- **Year Filtering**: Interactive timeline buttons for filtering by publication year
-
-### Bug Fixes
-- Resolved CSS class collision affecting publication timeline button visibility
-- Separated `.timeline-year` classes for Publications and Research Timeline sections
+Static HTML served by GitHub Pages: `index.html`, `tutorials.html`, `namd_tuts.html`, with `enhanced-styles.css` and `enhanced-scripts.js`.

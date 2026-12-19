@@ -70,10 +70,10 @@ if (window.__unifiedScriptsLoaded) {
       if (!el) return;
       new Typed("#typed-output", {
         strings: [
-          "MLIP &amp; GNN Developer",
-          "Nonadiabatic Dynamics Researcher",
-          "QM/MM Spectroscopy Specialist",
-          "Computational Drug Discovery",
+          "Machine Learning Scientist",
+          "ML Interatomic Potentials &amp; GNNs",
+          "Molecular Dynamics &amp; QM/MM",
+          "Drug &amp; Materials Discovery",
         ],
         typeSpeed: 50,
         backSpeed: 30,
@@ -408,8 +408,10 @@ if (window.__unifiedScriptsLoaded) {
             coords: [35.88, -106.3031],
             city: "Los Alamos, NM, USA",
             publications: [
+              "ML Nonadiabatic Dynamics (2026)",
+              "Perylene Diimide Trimers (2026)",
+              "Porphyrin Polymers (2026)",
               "Chiroptical Response (2025)",
-              "Perylene Diimide Trimers (2025)",
             ],
             collaborator: "Sergei Tretiak",
             isHome: true,
@@ -481,14 +483,21 @@ if (window.__unifiedScriptsLoaded) {
             name: "University of New Mexico (UNM)",
             coords: [35.0844, -106.6504],
             city: "Albuquerque, NM, USA",
-            publications: ["Perylene Diimide Trimers (2025)"],
+            publications: ["Perylene Diimide Trimers (2026)", "Porphyrin Polymers (2026)"],
             collaborator: "Jean-Hubert Olivier",
+          },
+          {
+            name: "Montana State University (MSU)",
+            coords: [45.6669, -111.0546],
+            city: "Bozeman, MT, USA",
+            publications: ["Porphyrin Polymers (2026)"],
+            collaborator: "Erik M. Grumstrup",
           },
           {
             name: "Universidad Nacional de Quilmes/CONICET",
             coords: [-34.7153, -58.2527],
             city: "Bernal, Argentina",
-            publications: ["Perylene Diimide Trimers (2025)"],
+            publications: ["Perylene Diimide Trimers (2026)", "ML Nonadiabatic Dynamics (2026)"],
             collaborator: "Sebastian Fernandez-Alberti",
           },
           {

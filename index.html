@@ -3,12 +3,12 @@
 
 <head>
   <meta charset="UTF-8">
-  <title>Ajay Khanna — ML for Science &amp; Computational Chemistry | LANL</title>
+  <title>Ajay Khanna | Computational Chemist and Machine Learning Scientist | MLIPs, Molecular Dynamics</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description"
-    content="Ajay Khanna — Postdoctoral Researcher at Los Alamos National Laboratory. Specializes in ML interatomic potentials (hippynn/HIP-NN), excited-state nonadiabatic dynamics, and computational drug discovery. PhD, UC Merced, 2024.">
+    content="Computational chemist and machine learning scientist at Los Alamos National Laboratory building ML interatomic potentials, GNNs and molecular dynamics for drug and materials discovery.">
   <meta name="keywords"
-    content="ML interatomic potentials, machine learning force fields, hippynn, HIP-NN, GNN, nonadiabatic molecular dynamics, excited-state dynamics, QM/MM spectroscopy, computational drug discovery, CADD, polariton chemistry, Ajay Khanna, LANL, Los Alamos, UC Merced">
+    content="Ajay Khanna, computational chemist, machine learning scientist, research scientist, ML interatomic potentials, MLIP, machine learning force fields, graph neural networks, GNN, PyTorch, molecular dynamics, quantum chemistry, DFT, TDDFT, QM/MM, active learning, uncertainty quantification, HPC, drug discovery, materials discovery, cheminformatics, RDKit, OpenMM, hippynn, HIP-NN, nonadiabatic molecular dynamics, Los Alamos National Laboratory">
   <meta name="author" content="Ajay Khanna">
   <meta name="theme-color" content="#1e40af">
   <link rel="canonical" href="https://ajaykhanna.github.io/">
@@ -17,22 +17,21 @@
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ajaykhanna.github.io/">
-  <meta property="og:title" content="Ajay Khanna — ML for Science &amp; Computational Chemistry | LANL">
+  <meta property="og:title" content="Ajay Khanna | Computational Chemist and Machine Learning Scientist | MLIPs, Molecular Dynamics">
   <meta property="og:description"
-    content="Postdoctoral Researcher at LANL specializing in ML interatomic potentials (hippynn), excited-state nonadiabatic dynamics, and computational drug discovery. Open-source tools: mlip_benchmark, MolSpecPy.">
+    content="Computational chemist and machine learning scientist at Los Alamos National Laboratory building ML interatomic potentials, GNNs and molecular dynamics for drug and materials discovery.">
   <meta property="og:image" content="https://ajaykhanna.github.io/images/head_img_ajay.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Portrait of Ajay Khanna">
   <meta property="og:site_name" content="Ajay Khanna - Computational Chemistry Portfolio">
   <meta property="og:locale" content="en_US">
 
   <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:card" content="summary">
   <meta name="twitter:site" content="@samdig">
   <meta name="twitter:creator" content="@samdig">
-  <meta name="twitter:title" content="Ajay Khanna — ML for Science &amp; Computational Chemistry | LANL">
+  <meta name="twitter:title" content="Ajay Khanna | Computational Chemist and Machine Learning Scientist | MLIPs, Molecular Dynamics">
   <meta name="twitter:description"
-    content="Postdoctoral Researcher at LANL specializing in ML interatomic potentials (hippynn), excited-state nonadiabatic dynamics, and computational drug discovery. Open-source tools: mlip_benchmark, MolSpecPy.">
+    content="Computational chemist and machine learning scientist at Los Alamos National Laboratory building ML interatomic potentials, GNNs and molecular dynamics for drug and materials discovery.">
   <meta name="twitter:image" content="https://ajaykhanna.github.io/images/head_img_ajay.png">
 
   <!-- Additional SEO Meta Tags -->
@@ -43,8 +42,6 @@
   <meta name="rating" content="General">
 
   <!-- Google Analytics 4 (GA4) -->
-  <!-- Replace 'G-8LEL36ZKV3' with your actual GA4 Measurement ID -->
-  <!-- Get your ID from: https://analytics.google.com/ -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-8LEL36ZKV3"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -69,8 +66,6 @@
   <!-- Preload Critical Hero Image for LCP Optimization -->
   <link rel="preload" href="./images/head_img_ajay.png" as="image" type="image/png" fetchpriority="high">
 
-  <!-- Tailwind CSS - Production CDN -->
-  <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@3.4.1/dist/tailwind.min.css"> -->
   <!-- Custom Styles -->
   <link rel="stylesheet" href="enhanced-styles.css">
   <script src="https://cdn.tailwindcss.com"></script>
@@ -89,103 +84,226 @@
 
   <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Ajay Khanna",
-    "givenName": "Ajay",
-    "familyName": "Khanna",
-    "url": "https://ajaykhanna.github.io",
-    "image": "https://ajaykhanna.github.io/images/head_img_ajay.png",
-    "jobTitle": "Postdoctoral Research Associate",
-    "description": "Postdoctoral Researcher at LANL specializing in ML interatomic potentials (hippynn/HIP-NN), excited-state nonadiabatic molecular dynamics, and computational drug discovery.",
-    "alumniOf": {
-      "@type": "Organization",
-      "name": "University of California, Merced",
-      "sameAs": "https://www.ucmerced.edu/"
-    },
-    "affiliation": [
-      {
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://ajaykhanna.github.io/#person",
+      "name": "Ajay Khanna",
+      "givenName": "Ajay",
+      "familyName": "Khanna",
+      "honorificSuffix": "PhD",
+      "url": "https://ajaykhanna.github.io/",
+      "image": "https://ajaykhanna.github.io/images/head_img_ajay.png",
+      "email": "mailto:quantphobia@gmail.com",
+      "jobTitle": "Computational Chemist and Machine Learning Scientist",
+      "description": "Computational chemist and machine learning scientist at Los Alamos National Laboratory building ML interatomic potentials, GNNs and molecular dynamics for drug and materials discovery.",
+      "worksFor": {
         "@type": "Organization",
         "name": "Los Alamos National Laboratory",
         "sameAs": "https://www.lanl.gov/"
       },
-      {
-        "@type": "Organization",
-        "name": "University of California, Merced",
-        "sameAs": "https://www.ucmerced.edu/"
-      }
-    ],
-    "knowsAbout": [
-      "ML Interatomic Potentials",
-      "Graph Neural Networks",
-      "Active Learning",
-      "Nonadiabatic Molecular Dynamics",
-      "Excited-State Dynamics",
-      "QM/MM Spectroscopy",
-      "Computational Drug Discovery",
-      "Polariton Chemistry",
-      "DFT/TDDFT",
-      "Python",
-      "PyTorch",
-      "HPC"
-    ],
-    "sameAs": [
-      "https://scholar.google.com/citations?user=qJM0sOIAAAAJ&hl=en",
-      "https://orcid.org/0000-0002-8313-1393",
-      "https://github.com/Ajaykhanna",
-      "https://www.linkedin.com/in/ajay-khanna/",
-      "https://x.com/samdig"
-    ],
-    "contactPoint": {
-      "@type": "ContactPoint",
-      "contactType": "Professional",
-      "url": "https://ajaykhanna.github.io#contact"
-    }
-  }
-  </script>
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "Ajay Khanna - Computational Chemistry Portfolio",
-    "url": "https://ajaykhanna.github.io",
-    "description": "Portfolio of Ajay Khanna — ML interatomic potentials, excited-state dynamics, computational drug discovery, and open-source tools for molecular science.",
-    "author": {
-      "@type": "Person",
-      "name": "Ajay Khanna"
-    },
-    "potentialAction": {
-      "@type": "SearchAction",
-      "target": "https://ajaykhanna.github.io/?s={search_term_string}",
-      "query-input": "required name=search_term_string"
-    }
-  }
-  </script>
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ProfilePage",
-    "mainEntity": {
-      "@type": "Person",
-      "name": "Ajay Khanna",
-      "description": "Postdoctoral Researcher at LANL specializing in ML interatomic potentials, excited-state dynamics, and computational drug discovery.",
-      "image": "https://ajaykhanna.github.io/images/head_img_ajay.png"
-    },
-    "breadcrumb": {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://ajaykhanna.github.io"
+      "hasOccupation": {
+        "@type": "Occupation",
+        "name": "Postdoctoral Research Associate, Machine Learning and Computational Chemistry",
+        "occupationLocation": {
+          "@type": "City",
+          "name": "Los Alamos, NM"
         }
+      },
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "University of California, Merced",
+          "sameAs": "https://www.ucmerced.edu/"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "National Institute of Technology Rourkela",
+          "sameAs": "https://www.nitrkl.ac.in/"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "University of Delhi",
+          "sameAs": "https://www.du.ac.in/"
+        }
+      ],
+      "knowsAbout": [
+        "Computational Chemistry",
+        "Machine Learning",
+        "Machine Learning Interatomic Potentials",
+        "Machine Learning Force Fields",
+        "Graph Neural Networks",
+        "PyTorch",
+        "Deep Learning",
+        "Molecular Dynamics",
+        "Nonadiabatic Molecular Dynamics",
+        "Quantum Chemistry",
+        "Density Functional Theory",
+        "TDDFT",
+        "Hybrid QM/MM",
+        "Active Learning",
+        "Uncertainty Quantification",
+        "High Performance Computing",
+        "Drug Discovery",
+        "Materials Discovery",
+        "Molecular Docking",
+        "Binding Free Energy",
+        "Cheminformatics",
+        "RDKit",
+        "OpenMM",
+        "Python"
+      ],
+      "sameAs": [
+        "https://scholar.google.com/citations?user=qJM0sOIAAAAJ",
+        "https://orcid.org/0000-0002-8313-1393",
+        "https://github.com/Ajaykhanna",
+        "https://www.linkedin.com/in/ajay-khanna/",
+        "https://x.com/samdig"
       ]
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://ajaykhanna.github.io/#profile",
+      "url": "https://ajaykhanna.github.io/",
+      "name": "Ajay Khanna | Computational Chemist and Machine Learning Scientist | MLIPs, Molecular Dynamics",
+      "dateModified": "2026-12-18",
+      "mainEntity": {
+        "@id": "https://ajaykhanna.github.io/#person"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ajaykhanna.github.io/#website",
+      "url": "https://ajaykhanna.github.io/",
+      "name": "Ajay Khanna",
+      "author": {
+        "@id": "https://ajaykhanna.github.io/#person"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "headline": "Machine Learning for Non-Adiabatic Excited State Molecular Dynamics",
+      "name": "Machine Learning for Non-Adiabatic Excited State Molecular Dynamics",
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "ChemRxiv (preprint)"
+      },
+      "datePublished": "2026",
+      "url": "https://doi.org/10.26434/chemrxiv.15012790/v1",
+      "sameAs": "https://doi.org/10.26434/chemrxiv.15012790/v1",
+      "author": {
+        "@id": "https://ajaykhanna.github.io/#person"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "headline": "Covalent Control of Excitonic Interactions in Perylene Diimide Trimers: A Computational Study",
+      "name": "Covalent Control of Excitonic Interactions in Perylene Diimide Trimers: A Computational Study",
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Nano Letters"
+      },
+      "datePublished": "2026",
+      "url": "https://doi.org/10.1021/acs.nanolett.5c05802",
+      "sameAs": "https://doi.org/10.1021/acs.nanolett.5c05802",
+      "author": {
+        "@id": "https://ajaykhanna.github.io/#person"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "headline": "Exciton Dynamics and Charge Diffusion in Supramolecular Porphyrin Polymers",
+      "name": "Exciton Dynamics and Charge Diffusion in Supramolecular Porphyrin Polymers",
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Chemistry of Materials"
+      },
+      "datePublished": "2026",
+      "url": "https://doi.org/10.1021/acs.chemmater.6c02703",
+      "sameAs": "https://doi.org/10.1021/acs.chemmater.6c02703",
+      "author": {
+        "@id": "https://ajaykhanna.github.io/#person"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "headline": "Deconstructing Chirality: Probing Local and Nonlocal Effects in Azobenzene Derivatives with X-ray Circular Dichroism",
+      "name": "Deconstructing Chirality: Probing Local and Nonlocal Effects in Azobenzene Derivatives with X-ray Circular Dichroism",
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "The Journal of Physical Chemistry Letters"
+      },
+      "datePublished": "2025",
+      "url": "https://doi.org/10.1021/acs.jpclett.5c02638",
+      "sameAs": "https://doi.org/10.1021/acs.jpclett.5c02638",
+      "author": {
+        "@id": "https://ajaykhanna.github.io/#person"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "headline": "Calculating Absorption and Fluorescence Spectra for Chromophores in Solution with Ensemble Franck-Condon Methods",
+      "name": "Calculating Absorption and Fluorescence Spectra for Chromophores in Solution with Ensemble Franck-Condon Methods",
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "The Journal of Chemical Physics"
+      },
+      "datePublished": "2024",
+      "url": "https://doi.org/10.1063/5.0217080",
+      "sameAs": "https://doi.org/10.1063/5.0217080",
+      "author": {
+        "@id": "https://ajaykhanna.github.io/#person"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "headline": "Axial H-Bonding Solvent Controls Inhomogeneous Spectral Broadening, While Peripheral H-Bonding Solvent Controls Vibronic Broadening: Cresyl Violet in Methanol",
+      "name": "Axial H-Bonding Solvent Controls Inhomogeneous Spectral Broadening, While Peripheral H-Bonding Solvent Controls Vibronic Broadening: Cresyl Violet in Methanol",
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "The Journal of Physical Chemistry B"
+      },
+      "datePublished": "2024",
+      "url": "https://doi.org/10.1021/acs.jpcb.4c01401",
+      "sameAs": "https://doi.org/10.1021/acs.jpcb.4c01401",
+      "author": {
+        "@id": "https://ajaykhanna.github.io/#person"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "headline": "Molecular Polariton Electroabsorption",
+      "name": "Molecular Polariton Electroabsorption",
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Nature Communications"
+      },
+      "datePublished": "2022",
+      "url": "https://doi.org/10.1038/s41467-022-35589-4",
+      "sameAs": "https://doi.org/10.1038/s41467-022-35589-4",
+      "author": {
+        "@id": "https://ajaykhanna.github.io/#person"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "headline": "Explicit Environmental and Vibronic Effects in Simulations of Linear and Nonlinear Optical Spectroscopy",
+      "name": "Explicit Environmental and Vibronic Effects in Simulations of Linear and Nonlinear Optical Spectroscopy",
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "The Journal of Chemical Physics"
+      },
+      "datePublished": "2021",
+      "url": "https://doi.org/10.1063/5.0038196",
+      "sameAs": "https://doi.org/10.1063/5.0038196",
+      "author": {
+        "@id": "https://ajaykhanna.github.io/#person"
+      }
     }
-  }
+  ]
+}
   </script>
 </head>
 
@@ -290,11 +408,11 @@
         </div>
 
         <p class="text-xl md:text-2xl max-w-4xl mx-auto mb-12 text-gray-200 leading-relaxed">
-          Building
-          <span class="text-blue-300 font-semibold">machine-learned interatomic potentials</span>,
-          <span class="text-green-300 font-semibold">nonadiabatic molecular dynamics</span>, and
-          <span class="text-teal-300 font-semibold">open-source tools</span>
-          for molecular science at LANL
+          Machine learning scientist at Los Alamos National Laboratory building
+          <span class="text-blue-300 font-semibold">ML interatomic potentials (MLIPs)</span>,
+          <span class="text-green-300 font-semibold">graph neural networks</span>, and
+          <span class="text-teal-300 font-semibold">molecular dynamics</span>
+          for drug and materials discovery
         </p>
 
         <!-- CTA Buttons -->
@@ -318,13 +436,13 @@
         <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-16 max-w-4xl mx-auto">
           <div class="stat-card bg-white bg-opacity-10 backdrop-blur-md rounded-lg p-4" data-aos="fade-up"
             data-aos-delay="100">
-            <div class="text-4xl font-bold text-blue-300 counter" data-target="7">7</div>
-            <div class="text-sm text-gray-300 mt-2">Publications</div>
+            <div class="text-4xl font-bold text-blue-300 counter" data-target="9">9</div>
+            <div class="text-sm text-gray-300 mt-2">Publications and preprints</div>
           </div>
           <div class="stat-card bg-white bg-opacity-10 backdrop-blur-md rounded-lg p-4" data-aos="fade-up"
             data-aos-delay="200">
             <a href="https://scholar.google.com/citations?user=qJM0sOIAAAAJ" target="_blank" rel="noopener noreferrer"
-               class="text-4xl font-bold text-green-300 hover:text-green-200 transition-colors">50+</a>
+               class="text-4xl font-bold text-green-300 hover:text-green-200 transition-colors" aria-label="80+ citations on Google Scholar">80+</a>
             <div class="text-sm text-gray-300 mt-2">Citations</div>
           </div>
           <div class="stat-card bg-white bg-opacity-10 backdrop-blur-md rounded-lg p-4" data-aos="fade-up"
@@ -334,7 +452,7 @@
           </div>
           <div class="stat-card bg-white bg-opacity-10 backdrop-blur-md rounded-lg p-4" data-aos="fade-up"
             data-aos-delay="400">
-            <div class="text-4xl font-bold text-teal-300 counter" data-target="3000">3000</div>
+            <div class="text-4xl font-bold text-teal-300 counter" data-target="5000">5000</div>
             <div class="text-sm text-gray-300 mt-2">Articles Downloaded</div>
           </div>
         </div>
@@ -342,8 +460,8 @@
 
       <!-- Scroll Indicator -->
       <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
-        <a href="#research-impact" class="text-white opacity-75 hover:opacity-100">
-          <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <a href="#research-impact" class="text-white opacity-75 hover:opacity-100 inline-block p-2" aria-label="Scroll to research focus">
+          <svg aria-hidden="true" class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
           </svg>
         </a>
@@ -369,17 +487,17 @@
                     width="192" height="192" loading="lazy">
                 </div>
                 <h3 class="text-2xl font-bold text-gray-900 mb-2">Ajay Khanna, Ph.D.</h3>
-                <p class="text-blue-600 font-semibold mb-1">Postdoctoral Researcher</p>
+                <p class="text-blue-600 font-semibold mb-1">Computational Chemist and Machine Learning Scientist</p>
                 <p class="text-gray-600 text-sm mb-6">Los Alamos National Laboratory</p>
 
                 <!-- Quick Stats -->
                 <div class="grid grid-cols-2 gap-4 mb-6">
                   <div class="bg-white rounded-lg p-3 shadow">
-                    <div class="text-2xl font-bold text-blue-600">7</div>
-                    <div class="text-xs text-gray-600">Publications</div>
+                    <div class="text-2xl font-bold text-blue-600">9</div>
+                    <div class="text-xs text-gray-600">Publications and preprints</div>
                   </div>
                   <div class="bg-white rounded-lg p-3 shadow">
-                    <div class="text-2xl font-bold text-green-600">50+</div>
+                    <div class="text-2xl font-bold text-green-600">80+</div>
                     <div class="text-xs text-gray-600">Citations</div>
                   </div>
                 </div>
@@ -406,19 +524,26 @@
               <div class="mb-8">
                 <h3 class="text-2xl font-bold text-gray-900 mb-4 flex items-center">
                   <span class="w-1 h-8 bg-blue-600 mr-3"></span>
-                  Research Objective
+                  About
                 </h3>
                 <div class="text-gray-700 leading-relaxed space-y-4">
                   <p>
-                    I'm a computational chemist at Los Alamos National Laboratory, specializing in the development
-                    and application of quantum mechanical methods and machine learning to solve critical challenges
-                    at the intersection of molecular science and real-world applications.
+                    I am a computational chemist and machine learning scientist at Los Alamos National Laboratory.
+                    I build machine learning interatomic potentials (MLIPs) and graph neural networks (GNNs) in
+                    PyTorch that replace quantum chemistry (semiempirical and DFT) calculations in molecular
+                    dynamics, for molecular, materials, and drug discovery.
                   </p>
                   <p>
-                    My research bridges fundamental theoretical chemistry with transformative solutions in drug
-                    discovery, energy materials, and sustainable technologies. I believe the most impactful
-                    computational research emerges at the intersection of rigorous quantum mechanics, efficient
-                    algorithms, and practical applications.
+                    My work covers the full machine learning force field pipeline: generating quantum chemistry
+                    training data (semiempirical, DFT, TDDFT) on GPU and HPC clusters, training graph neural network
+                    potentials, active learning and uncertainty quantification to choose new data, and benchmarking
+                    the models in molecular dynamics against ab initio reference. I also use hybrid QM/MM, molecular
+                    docking, and binding free energy methods for drug discovery.
+                  </p>
+                  <p>
+                    Before LANL, I completed a PhD in computational chemistry at UC Merced, where I led work on
+                    hybrid QM/MM absorption and fluorescence spectroscopy, and I interned in drug discovery at
+                    Frontier Medicines.
                   </p>
                 </div>
               </div>
@@ -437,8 +562,8 @@
                         d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
                         clip-rule="evenodd" />
                     </svg>
-                    <p class="text-gray-800">Developing deep learning frameworks for non-adiabatic molecular dynamics
-                      simulations</p>
+                    <p class="text-gray-800">Led a project that built HIP-NN graph neural network potentials for
+                      nonadiabatic excited state molecular dynamics (ChemRxiv 2026)</p>
                   </div>
                   <div class="flex items-start bg-blue-50 rounded-lg p-4 border-l-4 border-blue-500">
                     <svg class="w-5 h-5 text-blue-600 mr-3 mt-0.5 flex-shrink-0" fill="currentColor"
@@ -447,8 +572,8 @@
                         d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
                         clip-rule="evenodd" />
                     </svg>
-                    <p class="text-gray-800">Investigating chiroptical spectroscopy in π-stacked molecular aggregates
-                    </p>
+                    <p class="text-gray-800">Active learning and uncertainty quantification that build MLIP training sets
+                      with roughly 8x less data than a pooled baseline</p>
                   </div>
                   <div class="flex items-start bg-purple-50 rounded-lg p-4 border-l-4 border-purple-500">
                     <svg class="w-5 h-5 text-purple-600 mr-3 mt-0.5 flex-shrink-0" fill="currentColor"
@@ -457,7 +582,8 @@
                         d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
                         clip-rule="evenodd" />
                     </svg>
-                    <p class="text-gray-800">Designing QSPR models for energy transfer materials</p>
+                    <p class="text-gray-800">Benchmarking foundation models (MACE-POLAR-1, UMA-S) and MLIP molecular
+                      dynamics against ab initio reference on GPU and HPC clusters</p>
                   </div>
                 </div>
               </div>
@@ -471,7 +597,7 @@
                 <div class="flex flex-wrap gap-3">
                   <span
                     class="bg-gradient-to-r from-blue-500 to-blue-600 text-white px-4 py-2 rounded-full text-sm font-semibold shadow-md">
-                    Quantum Mechanics & QM/MM
+                    Quantum Chemistry &amp; QM/MM
                   </span>
                   <span
                     class="bg-gradient-to-r from-green-500 to-green-600 text-white px-4 py-2 rounded-full text-sm font-semibold shadow-md">
@@ -479,7 +605,7 @@
                   </span>
                   <span
                     class="bg-gradient-to-r from-purple-500 to-purple-600 text-white px-4 py-2 rounded-full text-sm font-semibold shadow-md">
-                    Machine Learning for Chemistry
+                    ML Interatomic Potentials &amp; GNNs
                   </span>
                   <span
                     class="bg-gradient-to-r from-orange-500 to-orange-600 text-white px-4 py-2 rounded-full text-sm font-semibold shadow-md">
@@ -487,7 +613,7 @@
                   </span>
                   <span
                     class="bg-gradient-to-r from-pink-500 to-pink-600 text-white px-4 py-2 rounded-full text-sm font-semibold shadow-md">
-                    Virtual Screening & Drug Design
+                    Drug Discovery &amp; Docking
                   </span>
                 </div>
               </div>
@@ -501,19 +627,19 @@
                 <ul class="space-y-3 text-gray-700">
                   <li class="flex items-start">
                     <svg class="w-5 h-5 text-orange-500 mr-3 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z"/></svg>
-                    <div><strong>Ph.D.</strong>, Computational Chemistry — UC Merced, 2024</div>
+                    <div><strong>Ph.D.</strong>, Computational Chemistry, UC Merced, 2024</div>
                   </li>
                   <li class="flex items-start">
                     <svg class="w-5 h-5 text-orange-500 mr-3 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z"/></svg>
-                    <div><strong>M.Sc.</strong>, Computational Chemistry — UC Merced</div>
+                    <div><strong>M.Sc.</strong>, Chemistry and Chemical Biology, UC Merced, 2022</div>
                   </li>
                   <li class="flex items-start">
                     <svg class="w-5 h-5 text-orange-500 mr-3 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z"/></svg>
-                    <div><strong>M.Sc.</strong>, Chemistry — NIT Rourkela</div>
+                    <div><strong>M.Sc.</strong>, Chemistry, NIT Rourkela, 2017</div>
                   </li>
                   <li class="flex items-start">
                     <svg class="w-5 h-5 text-orange-500 mr-3 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z"/></svg>
-                    <div><strong>B.Sc. (Hons.)</strong>, Chemistry — University of Delhi</div>
+                    <div><strong>B.Sc. (Hons.)</strong>, Chemistry, University of Delhi, 2015</div>
                   </li>
                 </ul>
               </div>
@@ -539,7 +665,7 @@
           <div class="flip-card" data-aos="fade-up" data-aos-delay="100">
             <div class="flip-card-inner">
               <div class="flip-card-front bg-gradient-to-br from-purple-500 to-purple-700 rounded-2xl shadow-xl p-8 text-white flex flex-col items-center justify-center">
-                <div class="text-6xl mb-4">🧠</div>
+                <div class="text-6xl mb-4" aria-hidden="true">🧠</div>
                 <h3 class="text-2xl font-bold text-center">ML Interatomic Potentials</h3>
                 <p class="text-purple-100 text-center mt-2">ML-for-Science &amp; HPC</p>
               </div>
@@ -560,7 +686,7 @@
                   </li>
                   <li class="flex items-start">
                     <svg class="w-5 h-5 text-purple-500 mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" /></svg>
-                    Tool: <em>mlip_benchmark</em> (open source)
+                    MLIP molecular dynamics benchmarking engine (releasing with an upcoming publication)
                   </li>
                 </ul>
                 <div class="mt-6 text-center">
@@ -574,7 +700,7 @@
           <div class="flip-card" data-aos="fade-up" data-aos-delay="200">
             <div class="flip-card-inner">
               <div class="flip-card-front bg-gradient-to-br from-green-500 to-green-700 rounded-2xl shadow-xl p-8 text-white flex flex-col items-center justify-center">
-                <div class="text-6xl mb-4">&#x26A1;</div>
+                <div class="text-6xl mb-4" aria-hidden="true">&#x26A1;</div>
                 <h3 class="text-2xl font-bold text-center">Excited-State Dynamics</h3>
                 <p class="text-green-100 text-center mt-2">Nonadiabatic MD &amp; Spectroscopy</p>
               </div>
@@ -595,7 +721,7 @@
                   </li>
                   <li class="flex items-start">
                     <svg class="w-5 h-5 text-green-500 mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" /></svg>
-                    Tool: <em>MolSpecPy</em> (open source)
+                    Contributor to <em>MolSpecPy</em> (open source)
                   </li>
                 </ul>
                 <div class="mt-6 text-center">
@@ -609,7 +735,7 @@
           <div class="flip-card" data-aos="fade-up" data-aos-delay="300">
             <div class="flip-card-inner">
               <div class="flip-card-front bg-gradient-to-br from-blue-500 to-blue-700 rounded-2xl shadow-xl p-8 text-white flex flex-col items-center justify-center">
-                <div class="text-6xl mb-4">💉</div>
+                <div class="text-6xl mb-4" aria-hidden="true">💉</div>
                 <h3 class="text-2xl font-bold text-center">Computational Drug Discovery</h3>
                 <p class="text-blue-100 text-center mt-2">CADD &amp; Structure-Based Design</p>
               </div>
@@ -622,7 +748,7 @@
                   </li>
                   <li class="flex items-start">
                     <svg class="w-5 h-5 text-blue-500 mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" /></svg>
-                    Docking &amp; binding free energy (MOE, AMBER)
+                    Docking &amp; binding free energy (MOE, AMBER, OpenMM)
                   </li>
                   <li class="flex items-start">
                     <svg class="w-5 h-5 text-blue-500 mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" /></svg>
@@ -644,7 +770,7 @@
 
         <!-- Forward interests note -->
         <p class="text-center text-gray-500 text-sm mt-12 max-w-2xl mx-auto" data-aos="fade-up">
-          <span class="font-semibold">Forward interests:</span> energy storage materials, CO₂ reduction catalysis, and green-energy applications — areas I am actively exploring.
+          <span class="font-semibold">Looking ahead:</span> applying ML interatomic potentials, GNNs and molecular simulation to drug discovery and materials discovery.
         </p>
 
       </div>
@@ -654,7 +780,7 @@
 
       <!-- Publications Section -->
       <section id="publications" class="my-12 " aria-labelledby="publications-heading">
-        <h2 id="publications-heading" class="text-3xl font-bold mb-4">🌟 Featured Publications</h2>
+        <h2 id="publications-heading" class="text-3xl font-bold mb-4"><span aria-hidden="true">🌟 </span>Publications</h2>
 
         <!-- Screen reader announcements for filter changes -->
         <div aria-live="polite" aria-atomic="true" class="sr-only" id="publication-filter-status"></div>
@@ -673,14 +799,19 @@
             <div class="publication-timeline-container">
               <div class="publication-timeline" role="group" aria-label="Filter publications by year">
                 <button class="timeline-year active" data-year="all" onclick="filterPublicationsByYear('all')"
-                  aria-pressed="true" aria-label="Show all publications (7 total)">
+                  aria-pressed="true" aria-label="Show all publications (9 total)">
                   <span class="year-label">All</span>
-                  <span class="year-count" aria-hidden="true">7</span>
+                  <span class="year-count" aria-hidden="true">9</span>
+                </button>
+                <button class="timeline-year" data-year="2026" onclick="filterPublicationsByYear('2026')"
+                  aria-pressed="false" aria-label="Show 2026 publications and preprints (3 total)">
+                  <span class="year-label">2026</span>
+                  <span class="year-count" aria-hidden="true">3</span>
                 </button>
                 <button class="timeline-year" data-year="2025" onclick="filterPublicationsByYear('2025')"
-                  aria-pressed="false" aria-label="Show 2025 publications (2 total)">
+                  aria-pressed="false" aria-label="Show 2025 publications (1 total)">
                   <span class="year-label">2025</span>
-                  <span class="year-count" aria-hidden="true">2</span>
+                  <span class="year-count" aria-hidden="true">1</span>
                 </button>
                 <button class="timeline-year" data-year="2024" onclick="filterPublicationsByYear('2024')"
                   aria-pressed="false" aria-label="Show 2024 publications (2 total)">
@@ -709,61 +840,50 @@
 
         <!-- Publication List -->
         <div class="publications-timeline-wrapper space-y-8" id="publicationList">
-          <!-- Publication 1 - NEW -->
-          <div class="publication-item" data-year="2025">
-            <h4 class="text-xl font-semibold">1. <a href="https://doi.org/10.1021/acs.nanolett.5c05802"
+          <!-- Publication 1: ChemRxiv preprint -->
+          <div class="publication-item" data-year="2026">
+            <h4 class="text-xl font-semibold">1. <a href="https://doi.org/10.26434/chemrxiv.15012790/v1"
+                class="text-blue-500 hover:underline">Machine Learning for Non-Adiabatic Excited State Molecular
+                Dynamics</a></h4>
+            <p style="width: fit-content;"><u><strong>Ajay Khanna</strong></u>, Patrick J. Lohr, Vishikh Athavale,
+              Ilkwon Cho, Tomáš Karella, Victor M. Freixas, Sebastian Fernandez-Alberti, Niranjan Govind, Olexandr
+              Isayev, Nicholas Lubbers, Marco Garavelli, Shaul Mukamel, and Sergei Tretiak <span
+                class="inline-block bg-gray-700 text-white text-xs px-2 py-1 rounded">ChemRxiv preprint (2026)</span>
+            </p>
+            <p class="mt-2 text-gray-700" style="background-color:aliceblue; color: grey; width:fit-content;"> ||
+              HIP-NN graph neural network potentials that predict excited state energies, forces, and nonadiabatic
+              coupling vectors and drive trajectory surface hopping with no electronic structure calculation during
+              propagation. Led the project.</p>
+          </div>
+
+          <!-- Publication 2: Nano Letters -->
+          <div class="publication-item" data-year="2026">
+            <h4 class="text-xl font-semibold">2. <a href="https://doi.org/10.1021/acs.nanolett.5c05802"
                 class="text-blue-500 hover:underline">Covalent Control of Excitonic Interactions in Perylene Diimide
                 Trimers: A Computational Study</a></h4>
-            <p style="width: fit-content;"><u><strong>Ajay Khanna</strong></u>, Jean-Huber Olivier, Sebastian
-              Fernandez-Albertia, and Sergei Tretiak <span
-                class="inline-block bg-[#4fbdd4] text-white text-xs px-2 py-1 rounded">Nano Letters (2026)</span>
+            <p style="width: fit-content;"><u><strong>Ajay Khanna</strong></u>, Jean-Hubert Olivier, Sebastian
+              Fernandez-Alberti, and Sergei Tretiak <span
+                class="inline-block bg-[#2b7f91] text-white text-xs px-2 py-1 rounded">Nano Lett. 26(1), 597-605 (2026)</span>
               <span class="inline-block bg-purple-200 text-purple-800 text-xs px-2 py-1 rounded font-semibold">Top 10%
                 Novelty</span>
             </p>
             <p class="mt-2 text-gray-700" style="background-color:aliceblue; color: grey; width:fit-content;"> ||
-              Comprehensive study investigating structural disorder effects on electronic and optical properties in
-              π-stacked perylene diimide aggregates, providing insights for organic photovoltaic design.</p>
+              Quantum chemistry study of how covalent tethering controls excitonic coupling and structural disorder
+              in π-stacked perylene diimide trimers. Led the study.</p>
           </div>
 
-          <!-- Publication 2 - Journal Cover -->
-          <div class="publication-item" data-year="2025">
-            <h4 class="text-xl font-semibold">2. <a href="https://doi.org/10.1021/acs.jpclett.5c02638"
-                class="text-blue-500 hover:underline">Deconstructing Chirality: Probing Local and Nonlocal Effects in
-                Azobenzene Derivatives with X-ray Circular Dichroism</a></h4>
-            <p style="width: fit-content;"><u><strong>Ajay Khanna</strong></u>, Victor M. Freixas, Lei Xu, Jérémy R.
-              Rouxel, Niranjan Govind, Marco Garavelli, Shaul Mukamel, and Sergei Tretiak <span
-                class="inline-block bg-[#41537b] text-white text-xs px-2 py-1 rounded">J. Phys. Chem. Lett. 16
-                (2025)</span>
-              <span class="inline-block bg-green-200 text-green-800 text-xs px-2 py-1 rounded font-semibold">Journal
-                Cover</span>
-              <span class="inline-block bg-purple-200 text-purple-800 text-xs px-2 py-1 rounded font-semibold">Top 15%
-                Novelty</span>
+          <!-- Publication 3: Chem. Mater. -->
+          <div class="publication-item" data-year="2026">
+            <h4 class="text-xl font-semibold">3. <a href="https://doi.org/10.1021/acs.chemmater.6c02703"
+                class="text-blue-500 hover:underline">Exciton Dynamics and Charge Diffusion in Supramolecular
+                Porphyrin Polymers</a></h4>
+            <p style="width: fit-content;">Tsironi, Orcutt, <u><strong>Ajay Khanna</strong></u>, Maleszka, King,
+              Jones, Darbah, Tretiak, Grumstrup, and Olivier <span
+                class="inline-block bg-[#41537b] text-white text-xs px-2 py-1 rounded">Chem. Mater. (2026)</span>
             </p>
             <p class="mt-2 text-gray-700" style="background-color:aliceblue; color: grey; width:fit-content;"> ||
-              Delivered foundational insights into the structural origins of chiroptical signals, leading to a
-              mechanistic
-              understanding crucial for the rational design of functional molecular machines. Accepted without revision
-              and selected for journal cover.</p>
-          </div>
-
-          <!-- Publication 3 -->
-          <div class="publication-item" data-year="2024">
-            <h4 class="text-xl font-semibold">3. <a href="https://doi.org/10.1063/5.0217080"
-                class="text-blue-500 hover:underline">Calculating Absorption and Fluorescence Spectra for Chromophores
-                in
-                Solution with Ensemble Franck-Condon Methods</a></h4>
-            <p style="width: fit-content;"><u><strong>Ajay Khanna</strong></u>, Sapana V. Shedge, Tim J. Zuehlsdorff,
-              Christine M. Isborn <span class="inline-block bg-red-600 text-white text-xs px-2 py-1 rounded">J. Chem.
-                Phys. (2024)</span><span
-                class="inline-block bg-gray-200 text-gray-800 text-xs px-2 py-1 rounded">Citations: 6</span>
-              <span class="inline-block bg-purple-200 text-purple-800 text-xs px-2 py-1 rounded font-semibold">Top 5-25%
-                Novelty</span>
-            </p>
-
-            <p class="mt-2 text-gray-700" style="background-color:aliceblue; color: grey; width:fit-content;"> || Novel
-              computational approach for accurate prediction of absorption and fluorescence spectra in solution,
-              advancing
-              spectroscopic analysis techniques.</p>
+              Applied and benchmarked the MACE-POLAR-1 and UMA-S foundation models on porphyrin polymers; the
+              computed 3.40 Å stacking distance matched X-ray diffraction.</p>
           </div>
 
           <!-- Toggle Button -->
@@ -779,33 +899,44 @@
             </button>
           </div>
 
-          <!-- Publication 4 -->
-          <div class="publication-item publication-collapsed" data-year="2022">
-            <h4 class="text-xl font-semibold">4. <a href="https://www.nature.com/articles/s41467-022-35589-4"
-                class="text-blue-500 hover:underline">Molecular Polariton Electroabsorption</a></h4>
-            <p style="width: fit-content;">Chiao-Yu Cheng, Nina Krainova, Alyssa Brigeman, <u><strong>Ajay
-                  Khanna</strong></u>, Sapana Shedge, Christine Isborn, Joel Yuen-Zhou, Noel C. Giebink <span
-                class="inline-block bg-green-800 text-white text-xs px-2 py-1 rounded">Nature Comm. (2022)</span> <span
-                class="inline-block bg-gray-200 text-gray-800 text-xs px-2 py-1 rounded">Citations: 27</span></p>
-            <p class="mt-2 text-gray-700" style="background-color:aliceblue; color: grey; width:fit-content;"> || Novel
-              study on molecular polariton electroabsorption, opening new avenues in optoelectronics and quantum
-              technology.</p>
-          </div>
-          <!-- Publication 5 -->
-          <div class="publication-item publication-collapsed" data-year="2021">
-            <h4 class="text-xl font-semibold">5. <a
-                href="https://pubs.aip.org/aip/jcp/article/154/8/084116/1062868/Explicit-environmental-and-vibronic-effects-in"
-                class="text-blue-500 hover:underline">Explicit Environmental and Vibronic Effects in Simulations of
-                Linear
-                and Nonlinear Optical Spectroscopy</a></h4>
-            <p style="width: fit-content;">Sapana V. Shedge, Tim J. Zuehlsdorff, <u><strong>Ajay Khanna</strong></u>,
-              Stacey Conley, Christine M. Isborn <span
-                class="inline-block bg-red-600 text-white text-xs px-2 py-1 rounded">J. Chem. Phys. (2021)</span> <span
-                class="inline-block bg-gray-200 text-gray-800 text-xs px-2 py-1 rounded">Citations: 15</span></p>
+          <!-- Publication 4 - Journal Cover -->
+          <div class="publication-item publication-collapsed" data-year="2025">
+            <h4 class="text-xl font-semibold">4. <a href="https://doi.org/10.1021/acs.jpclett.5c02638"
+                class="text-blue-500 hover:underline">Deconstructing Chirality: Probing Local and Nonlocal Effects in
+                Azobenzene Derivatives with X-ray Circular Dichroism</a></h4>
+            <p style="width: fit-content;"><u><strong>Ajay Khanna</strong></u>, Victor M. Freixas, Lei Xu, Jérémy R.
+              Rouxel, Niranjan Govind, Marco Garavelli, Shaul Mukamel, and Sergei Tretiak <span
+                class="inline-block bg-[#41537b] text-white text-xs px-2 py-1 rounded">J. Phys. Chem. Lett. 16
+                (2025)</span>
+              <span class="inline-block bg-green-200 text-green-800 text-xs px-2 py-1 rounded font-semibold">Journal
+                Cover</span>
+              <span class="inline-block bg-purple-200 text-purple-800 text-xs px-2 py-1 rounded font-semibold">Top 15%
+                Novelty</span>
+            </p>
             <p class="mt-2 text-gray-700" style="background-color:aliceblue; color: grey; width:fit-content;"> ||
-              Comprehensive exploration of environmental and vibronic effects in optical spectroscopy simulations,
-              enhancing accuracy in molecular property predictions.</p>
+              X-ray circular dichroism simulations (ORCA) that separate local and nonlocal sources of the chiroptical
+              signal in azobenzene derivatives. Accepted without revision and selected for the journal cover.</p>
           </div>
+
+          <!-- Publication 5 -->
+          <div class="publication-item publication-collapsed" data-year="2024">
+            <h4 class="text-xl font-semibold">5. <a href="https://doi.org/10.1063/5.0217080"
+                class="text-blue-500 hover:underline">Calculating Absorption and Fluorescence Spectra for Chromophores
+                in
+                Solution with Ensemble Franck-Condon Methods</a></h4>
+            <p style="width: fit-content;"><u><strong>Ajay Khanna</strong></u>, Sapana V. Shedge, Tim J. Zuehlsdorff,
+              Christine M. Isborn <span class="inline-block bg-red-600 text-white text-xs px-2 py-1 rounded">J. Chem.
+                Phys. (2024)</span><span
+                class="inline-block bg-gray-200 text-gray-800 text-xs px-2 py-1 rounded">Citations: 6</span>
+              <span class="inline-block bg-purple-200 text-purple-800 text-xs px-2 py-1 rounded font-semibold">Top 5-25%
+                Novelty</span>
+            </p>
+
+            <p class="mt-2 text-gray-700" style="background-color:aliceblue; color: grey; width:fit-content;"> ||
+              Ensemble Franck-Condon methods for absorption and fluorescence spectra of chromophores in solution;
+              the best method matched the reference accuracy at 25% of the computational cost. Led the work.</p>
+          </div>
+
           <!-- Publication 6 -->
           <div class="publication-item publication-collapsed" data-year="2024">
             <h4 class="text-xl font-semibold">6. <a href="https://pubs.acs.org/doi/full/10.1021/acs.jpcb.4c01401"
@@ -818,12 +949,38 @@
                 2024</span> <span class="inline-block bg-gray-200 text-gray-800 text-xs px-2 py-1 rounded">Citations:
                 6</span></p>
             <p class="mt-2 text-gray-700" style="background-color:aliceblue; color: grey; width:fit-content;"> ||
-              Systematic dissection of solvent effects on spectral line shapes, improving simulation accuracy by
-              identifying the critical role of specific molecular interactions.</p>
+              How axial and peripheral hydrogen bonding solvent molecules shape the absorption line shape of cresyl
+              violet in methanol.</p>
           </div>
           <!-- Publication 7 -->
+          <div class="publication-item publication-collapsed" data-year="2022">
+            <h4 class="text-xl font-semibold">7. <a href="https://www.nature.com/articles/s41467-022-35589-4"
+                class="text-blue-500 hover:underline">Molecular Polariton Electroabsorption</a></h4>
+            <p style="width: fit-content;">Chiao-Yu Cheng, Nina Krainova, Alyssa Brigeman, <u><strong>Ajay
+                  Khanna</strong></u>, Sapana Shedge, Christine Isborn, Joel Yuen-Zhou, Noel C. Giebink <span
+                class="inline-block bg-green-800 text-white text-xs px-2 py-1 rounded">Nature Comm. (2022)</span> <span
+                class="inline-block bg-gray-200 text-gray-800 text-xs px-2 py-1 rounded">Citations: 27</span></p>
+            <p class="mt-2 text-gray-700" style="background-color:aliceblue; color: grey; width:fit-content;"> ||
+              Molecular polariton electroabsorption, with experimental groups at Penn State and UC San Diego;
+              computed excited state properties and spectra of J and H aggregates.</p>
+          </div>
+          <!-- Publication 8 -->
+          <div class="publication-item publication-collapsed" data-year="2021">
+            <h4 class="text-xl font-semibold">8. <a
+                href="https://pubs.aip.org/aip/jcp/article/154/8/084116/1062868/Explicit-environmental-and-vibronic-effects-in"
+                class="text-blue-500 hover:underline">Explicit Environmental and Vibronic Effects in Simulations of
+                Linear
+                and Nonlinear Optical Spectroscopy</a></h4>
+            <p style="width: fit-content;">Sapana V. Shedge, Tim J. Zuehlsdorff, <u><strong>Ajay Khanna</strong></u>,
+              Stacey Conley, Christine M. Isborn <span
+                class="inline-block bg-red-600 text-white text-xs px-2 py-1 rounded">J. Chem. Phys. (2021)</span> <span
+                class="inline-block bg-gray-200 text-gray-800 text-xs px-2 py-1 rounded">Citations: 15</span></p>
+            <p class="mt-2 text-gray-700" style="background-color:aliceblue; color: grey; width:fit-content;"> ||
+              Environmental and vibronic effects in simulations of linear and nonlinear optical spectra.</p>
+          </div>
+          <!-- Publication 9 -->
           <div class="publication-item publication-collapsed" data-year="2018">
-            <h4 class="text-xl font-semibold">7. <a href="https://hittransaction.in/journals/4_1A/41A_01.pdf"
+            <h4 class="text-xl font-semibold">9. <a href="https://hittransaction.in/journals/4_1A/41A_01.pdf"
                 class="text-blue-500 hover:underline">Ligand Driven Electron Counting Rule Selection: A Case Study for
                 Ge5R Complex</a></h4>
             <p style="width: fit-content;">Rakesh Parida, G. Naaresh Reddy, <u><strong>Ajay Khanna</strong></u>,
@@ -831,8 +988,7 @@
                 class="inline-block bg-indigo-600 text-white text-xs px-2 py-1 rounded">Int. J. HIT. TRANSC: ECCN. Vol
                 (2018)</span></p>
             <p class="mt-2 text-gray-700" style="background-color:aliceblue; color: grey; width:fit-content;"> ||
-              Theoretical investigation of ligand-driven electron counting rules in germanium cluster complexes,
-              contributing to understanding of main-group element chemistry.</p>
+              Ligand driven electron counting rules in germanium cluster complexes.</p>
           </div>
         </div>
       </section>
@@ -871,19 +1027,6 @@
         <div class="relative">
           <div class="overflow-hidden">
             <div class="flex transition-transform duration-300 ease-in-out" id="projectSlider">
-              <!-- Project: mlip_benchmark -->
-              <div class="flex-shrink-0 w-full md:w-1/2 lg:w-1/3 px-3 project-item" data-category="tools">
-                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
-                  <div class="w-full h-48 bg-gradient-to-br from-purple-600 to-purple-800 flex items-center justify-center">
-                    <span class="text-white text-4xl font-mono font-bold">mlip</span>
-                  </div>
-                  <div class="p-4 bg-gray-100">
-                    <h3 class="text-xl font-semibold mb-2"><a href="https://github.com/Ajaykhanna/mlip_benchmark"
-                        target="_blank" rel="noopener noreferrer" class="text-blue-500 hover:underline">mlip_benchmark</a></h3>
-                    <p class="text-gray-700">Benchmarking suite for ML interatomic potentials — evaluates accuracy, speed, and transferability of GNN-based force fields on standard datasets.</p>
-                  </div>
-                </div>
-              </div>
               <!-- Project: MolSpecPy -->
               <div class="flex-shrink-0 w-full md:w-1/2 lg:w-1/3 px-3 project-item" data-category="spectroscopy">
                 <div class="bg-white rounded-lg shadow-lg overflow-hidden">
@@ -891,9 +1034,9 @@
                     <span class="text-white text-4xl font-mono font-bold">MolSpec</span>
                   </div>
                   <div class="p-4 bg-gray-100">
-                    <h3 class="text-xl font-semibold mb-2"><a href="https://github.com/Ajaykhanna/MolSpecPy"
-                        target="_blank" rel="noopener noreferrer" class="text-blue-500 hover:underline">MolSpecPy</a></h3>
-                    <p class="text-gray-700">Python toolkit for computing absorption and emission spectra of chromophores in solution, interfaced with TeraChem for QM/MM workflows.</p>
+                    <h3 class="text-xl font-semibold mb-2"><a href="https://github.com/tjz21/Spectroscopy_python_code"
+                        target="_blank" rel="noopener noreferrer" class="text-blue-500 hover:underline">MolSpecPy (contributor)</a></h3>
+                    <p class="text-gray-700">Open source Python package for absorption and fluorescence spectra of molecules in solution. I contributed the TeraChem interfaced absorption and fluorescence capability (J. Chem. Phys. 2024).</p>
                   </div>
                 </div>
               </div>
@@ -906,7 +1049,7 @@
                   <div class="p-4 bg-gray-100">
                     <h3 class="text-xl font-semibold mb-2"><a href="https://github.com/lanl/hippynn"
                         target="_blank" rel="noopener noreferrer" class="text-blue-500 hover:underline">hippynn (contributor)</a></h3>
-                    <p class="text-gray-700">Contributor to LANL's HIP-NN/hippynn framework — a PyTorch-based graph neural network library for machine-learned interatomic potentials at HPC scale.</p>
+                    <p class="text-gray-700">Contributor to LANL's hippynn, a PyTorch graph neural network library (HIP-NN) for machine learning interatomic potentials. The ML nonadiabatic dynamics code from the ChemRxiv 2026 preprint is in review for the package.</p>
                   </div>
                 </div>
               </div>
@@ -920,7 +1063,7 @@
                         href="https://github.com/Ajaykhanna/Molecular_Dynamics_101/tree/main/utilities" target="_blank"
                         rel="noopener noreferrer" class="text-blue-500 hover:underline">Computing Absorption and
                         Fluorescence Spectra</a></h3>
-                    <p class="text-gray-700">Calculating absorption and fluroscence spectra of molecules in explicit
+                    <p class="text-gray-700">Calculating absorption and fluorescence spectra of molecules in explicit
                       environment using ensemble Franck-Condon methods </p>
                   </div>
                 </div>
@@ -934,7 +1077,7 @@
                     <h3 class="text-xl font-semibold mb-2"><a
                         href="https://github.com/Ajaykhanna/Molecular_Dynamics_101/tree/main/utilities" target="_blank"
                         rel="noopener noreferrer" class="text-blue-500 hover:underline">Automate QM/MM Sims</a></h3>
-                    <p class="text-gray-700">A Python program designed automate MD trajectories containing dyes in
+                    <p class="text-gray-700">A Python program designed to automate MD trajectories containing dyes in
                       solvents to hybrid QM/MM simulations. </p>
                   </div>
                 </div>
@@ -1023,7 +1166,8 @@
             <p class="text-gray-700 mb-3">GNN-based force fields, active learning, and uncertainty quantification at HPC scale</p>
             <div class="flex flex-wrap gap-2">
               <span class="bg-purple-50 text-purple-700 text-xs px-2 py-1 rounded">hippynn / HIP-NN</span>
-              <span class="bg-purple-50 text-purple-700 text-xs px-2 py-1 rounded">mlip_benchmark</span>
+              <span class="bg-purple-50 text-purple-700 text-xs px-2 py-1 rounded">ASE</span>
+              <span class="bg-purple-50 text-purple-700 text-xs px-2 py-1 rounded">MACE / UMA</span>
               <span class="bg-purple-50 text-purple-700 text-xs px-2 py-1 rounded">PyTorch</span>
               <span class="bg-purple-50 text-purple-700 text-xs px-2 py-1 rounded">PyTorch Geometric</span>
             </div>
@@ -1048,6 +1192,9 @@
               <span class="bg-green-50 text-green-700 text-xs px-2 py-1 rounded">ORCA</span>
               <span class="bg-green-50 text-green-700 text-xs px-2 py-1 rounded">AMBER</span>
               <span class="bg-green-50 text-green-700 text-xs px-2 py-1 rounded">OpenMM</span>
+              <span class="bg-green-50 text-green-700 text-xs px-2 py-1 rounded">Q-Chem</span>
+              <span class="bg-green-50 text-green-700 text-xs px-2 py-1 rounded">PySEQM</span>
+              <span class="bg-green-50 text-green-700 text-xs px-2 py-1 rounded">GPU4PySCF</span>
             </div>
           </div>
 
@@ -1091,7 +1238,8 @@
               <span class="bg-pink-50 text-pink-700 text-xs px-2 py-1 rounded">PyTorch</span>
               <span class="bg-pink-50 text-pink-700 text-xs px-2 py-1 rounded">hippynn</span>
               <span class="bg-pink-50 text-pink-700 text-xs px-2 py-1 rounded">Scikit-learn</span>
-              <span class="bg-pink-50 text-pink-700 text-xs px-2 py-1 rounded">Ray</span>
+              <span class="bg-pink-50 text-pink-700 text-xs px-2 py-1 rounded">Ray Tune</span>
+              <span class="bg-pink-50 text-pink-700 text-xs px-2 py-1 rounded">Active Learning</span>
             </div>
           </div>
 
@@ -1113,7 +1261,8 @@
               <span class="bg-indigo-50 text-indigo-700 text-xs px-2 py-1 rounded">C++</span>
               <span class="bg-indigo-50 text-indigo-700 text-xs px-2 py-1 rounded">CUDA</span>
               <span class="bg-indigo-50 text-indigo-700 text-xs px-2 py-1 rounded">SLURM</span>
-              <span class="bg-indigo-50 text-indigo-700 text-xs px-2 py-1 rounded">Ray</span>
+              <span class="bg-indigo-50 text-indigo-700 text-xs px-2 py-1 rounded">Docker</span>
+              <span class="bg-indigo-50 text-indigo-700 text-xs px-2 py-1 rounded">Bash</span>
             </div>
           </div>
 
@@ -1142,8 +1291,8 @@
       <!-- Experience Section -->
       <section id="experience" class="my-12">
         <h2 class="text-3xl font-bold mb-4" data-aos="fade-up">Professional Experience</h2>
-        <p class="text-lg text-gray-600 mb-8" data-aos="fade-up" data-aos-delay="100">Research and development at the
-          forefront of computational chemistry</p>
+        <p class="text-lg text-gray-600 mb-8" data-aos="fade-up" data-aos-delay="100">Machine learning, molecular
+          simulation, and drug discovery</p>
 
         <div class="space-y-8">
 
@@ -1152,7 +1301,7 @@
             data-aos-delay="100">
             <div class="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
               <div>
-                <h3 class="text-2xl font-semibold text-gray-900">Postdoctoral Research Associate</h3>
+                <h3 class="text-2xl font-semibold text-gray-900">Postdoctoral Research Associate, Machine Learning and Computational Chemistry</h3>
                 <p class="text-xl text-green-600 mt-1">Los Alamos National Laboratory (LANL)</p>
                 <p class="text-gray-600 mt-1">Advisor: Dr. Sergei Tretiak</p>
               </div>
@@ -1165,38 +1314,60 @@
               <h4 class="font-semibold text-gray-800 mb-2">Key Achievements:</h4>
               <ul class="space-y-2 text-gray-700">
                 <li class="flex items-start">
-                  <svg class="w-5 h-5 text-green-500 mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                  <svg class="w-5 h-5 text-green-500 mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
                     <path fill-rule="evenodd"
                       d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
                       clip-rule="evenodd" />
                   </svg>
-                  Developing deep learning-based surrogate models for non-adiabatic molecular dynamics simulations
+                  <span>Led a project that built HIP-NN graph neural network potentials for nonadiabatic excited state molecular dynamics: the models predict excited state energies, forces, and nonadiabatic coupling vectors and drive trajectory surface hopping with no electronic structure calculation during propagation (ChemRxiv 2026; code in review for lanl/hippynn)</span>
                 </li>
                 <li class="flex items-start">
-                  <svg class="w-5 h-5 text-green-500 mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                  <svg class="w-5 h-5 text-green-500 mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
                     <path fill-rule="evenodd"
                       d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
                       clip-rule="evenodd" />
                   </svg>
-                  Established quantitative structure-property relationships (QSPR) in π-stacked molecular aggregates
-                  (perylene diimide, squaraine, and cyanine dyes)
+                  <span>Trained GNN potentials with sub-meV energy errors; 100 ps microcanonical molecular dynamics held total energy drift below 0.5 meV</span>
                 </li>
                 <li class="flex items-start">
-                  <svg class="w-5 h-5 text-green-500 mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                  <svg class="w-5 h-5 text-green-500 mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
                     <path fill-rule="evenodd"
                       d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
                       clip-rule="evenodd" />
                   </svg>
-                  Generated foundational insights into the structural origins of chiroptical signals in chiral molecular
-                  aggregates
+                  <span>Active learning and uncertainty quantification: wrote the seed generation and PySEQM labeling scripts and built gap stratified data splits, giving roughly 8x better data efficiency than the pooled baseline</span>
                 </li>
                 <li class="flex items-start">
-                  <svg class="w-5 h-5 text-green-500 mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                  <svg class="w-5 h-5 text-green-500 mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
                     <path fill-rule="evenodd"
                       d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
                       clip-rule="evenodd" />
                   </svg>
-                  <span><strong>Co-organizer, MLCM-26</strong> — Machine Learning in Chemical &amp; Materials Sciences, Santa Fe, 2026</span>
+                  <span>Author of a SLURM aware workflow engine for high throughput quantum chemistry training data (Gaussian, NEXMD, PySEQM, Q-Chem, GPU4PySCF) on multiple GPUs, and of an MLIP benchmarking engine run at 1,000 trajectories per system on PSC Bridges-2 and LANL clusters</span>
+                </li>
+                <li class="flex items-start">
+                  <svg class="w-5 h-5 text-green-500 mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+                    <path fill-rule="evenodd"
+                      d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                      clip-rule="evenodd" />
+                  </svg>
+                  <span>Applied and benchmarked the MACE-POLAR-1 and UMA-S foundation models on porphyrin polymers; the computed 3.40 Å stacking distance matched X-ray diffraction (Chem. Mater. 2026)</span>
+                </li>
+                <li class="flex items-start">
+                  <svg class="w-5 h-5 text-green-500 mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+                    <path fill-rule="evenodd"
+                      d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                      clip-rule="evenodd" />
+                  </svg>
+                  <span>Led a quantum chemistry study of excitonic coupling in perylene diimide trimers (Nano Letters 2026, top 10%); contributed X-ray circular dichroism simulations of azobenzene derivatives (J. Phys. Chem. Lett. 2025, journal cover)</span>
+                </li>
+                <li class="flex items-start">
+                  <svg class="w-5 h-5 text-green-500 mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+                    <path fill-rule="evenodd"
+                      d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                      clip-rule="evenodd" />
+                  </svg>
+                  <span><strong>Co-organized MLCM-26</strong> (Machine Learning in Chemical and Materials Sciences, Santa Fe, May 2026; raised $50K+) and co-organizing <a href="https://mlcm-27.github.io/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">MLCM-27</a> (June 21 to 24, 2027)</span>
                 </li>
               </ul>
             </div>
@@ -1204,11 +1375,12 @@
             <div class="mt-4">
               <h4 class="font-semibold text-gray-800 mb-2">Research Focus:</h4>
               <div class="flex flex-wrap gap-2">
-                <span class="bg-green-50 text-green-700 text-sm px-3 py-1 rounded-full">Deep Learning</span>
-                <span class="bg-green-50 text-green-700 text-sm px-3 py-1 rounded-full">Non-adiabatic MD</span>
-                <span class="bg-green-50 text-green-700 text-sm px-3 py-1 rounded-full">QM/MM</span>
-                <span class="bg-green-50 text-green-700 text-sm px-3 py-1 rounded-full">Photophysics</span>
-                <span class="bg-green-50 text-green-700 text-sm px-3 py-1 rounded-full">Chiroptical Spectroscopy</span>
+                <span class="bg-green-50 text-green-700 text-sm px-3 py-1 rounded-full">MLIPs</span>
+                <span class="bg-green-50 text-green-700 text-sm px-3 py-1 rounded-full">Graph Neural Networks</span>
+                <span class="bg-green-50 text-green-700 text-sm px-3 py-1 rounded-full">PyTorch</span>
+                <span class="bg-green-50 text-green-700 text-sm px-3 py-1 rounded-full">Nonadiabatic MD</span>
+                <span class="bg-green-50 text-green-700 text-sm px-3 py-1 rounded-full">Active Learning</span>
+                <span class="bg-green-50 text-green-700 text-sm px-3 py-1 rounded-full">HPC</span>
               </div>
             </div>
           </div>
@@ -1218,12 +1390,12 @@
             data-aos-delay="200">
             <div class="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
               <div>
-                <h3 class="text-2xl font-semibold text-gray-900">Graduate Researcher</h3>
+                <h3 class="text-2xl font-semibold text-gray-900">PhD Researcher, Computational Chemistry</h3>
                 <p class="text-xl text-blue-600 mt-1">University of California, Merced</p>
-                <p class="text-gray-600 mt-1">Computational Chemistry & Physics</p>
+                <p class="text-gray-600 mt-1">Advisor: Prof. Christine Isborn</p>
               </div>
               <div class="text-gray-500 mt-2 md:mt-0">
-                <span class="bg-gray-100 px-3 py-1 rounded-full text-sm">2018 - 2024</span>
+                <span class="bg-gray-100 px-3 py-1 rounded-full text-sm">Aug 2018 - Aug 2024</span>
               </div>
             </div>
 
@@ -1236,8 +1408,9 @@
                       d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
                       clip-rule="evenodd" />
                   </svg>
-                  Extended ensemble Franck-Condon methods for accurate full stack UV-Vis spectroscopy predictions in
-                  solution (J. Chem. Phys. 2024)
+                  Led the work on ensemble Franck-Condon methods for absorption and fluorescence spectra of molecules
+                  in solution (J. Chem. Phys. 2024); the best method matched the reference accuracy at 25% of the
+                  computational cost
                 </li>
                 <li class="flex items-start">
                   <svg class="w-5 h-5 text-green-500 mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
@@ -1245,7 +1418,9 @@
                       d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
                       clip-rule="evenodd" />
                   </svg>
-                  Co-authored Nature Communications publication on molecular polariton electroabsorption (27 citations)
+                  Built hybrid QM/MM ab initio molecular dynamics pipelines with TeraChem and AMBER (GAFF2),
+                  electrostatic embedding, and TDDFT, run on HPC clusters; contributed the TeraChem interfaced spectroscopy
+                  capability to MolSpecPy
                 </li>
                 <li class="flex items-start">
                   <svg class="w-5 h-5 text-green-500 mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
@@ -1253,7 +1428,8 @@
                       d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
                       clip-rule="evenodd" />
                   </svg>
-                  Developed QM/MM automation tools reducing simulation setup time by 70%
+                  Co-authored a Nature Communications paper on molecular polariton electroabsorption, computing excited
+                  state properties, charge transfer, and spectra of J and H aggregates
                 </li>
                 <li class="flex items-start">
                   <svg class="w-5 h-5 text-green-500 mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
@@ -1261,7 +1437,7 @@
                       d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
                       clip-rule="evenodd" />
                   </svg>
-                  Contributor to a <strong>$7.5M DOD-funded</strong> collaborative project on polariton chemistry and cavity quantum electrodynamics (Isborn group, UC Merced)
+                  Worked with experimental groups at UC San Diego and Penn State in a <strong>$7.5M DOD-funded</strong> project on polariton chemistry
                 </li>
               </ul>
             </div>
@@ -1269,22 +1445,22 @@
             <div class="mt-4">
               <h4 class="font-semibold text-gray-800 mb-2">Research Focus:</h4>
               <div class="flex flex-wrap gap-2">
-                <span class="bg-blue-50 text-blue-700 text-sm px-3 py-1 rounded-full">Resonance Energy Transfer</span>
+                <span class="bg-blue-50 text-blue-700 text-sm px-3 py-1 rounded-full">Quantum Chemistry (DFT, TDDFT)</span>
                 <span class="bg-blue-50 text-blue-700 text-sm px-3 py-1 rounded-full">Optical Spectroscopy</span>
                 <span class="bg-blue-50 text-blue-700 text-sm px-3 py-1 rounded-full">QM/MM Methods</span>
-                <span class="bg-blue-50 text-blue-700 text-sm px-3 py-1 rounded-full">GPU Computing</span>
+                <span class="bg-blue-50 text-blue-700 text-sm px-3 py-1 rounded-full">Ab Initio MD</span>
               </div>
             </div>
           </div>
 
-          <!-- CADD Intern Position at Frontier Medicines -->
+          <!-- Drug discovery internship at Frontier Medicines -->
           <div class="bg-white rounded-lg shadow-lg p-6 border-l-4 border-orange-500" data-aos="fade-up"
             data-aos-delay="300">
             <div class="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
               <div>
-                <h3 class="text-2xl font-semibold text-gray-900">Computer-Aided Drug Design (CADD) Intern</h3>
+                <h3 class="text-2xl font-semibold text-gray-900">Computational Chemistry Intern, Drug Discovery</h3>
                 <p class="text-xl text-orange-600 mt-1">Frontier Medicines</p>
-                <p class="text-gray-600 mt-1">Computational Chemistry & Drug Discovery</p>
+                <p class="text-gray-600 mt-1">South San Francisco, CA</p>
               </div>
               <div class="text-gray-500 mt-2 md:mt-0">
                 <span class="bg-orange-100 px-3 py-1 rounded-full text-sm font-semibold">May 2023 - Aug 2023</span>
@@ -1301,9 +1477,8 @@
                       d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
                       clip-rule="evenodd" />
                   </svg>
-                  Developed Python pipelines to automate SMILES-to-desolvation energy calculations and conformational
-                  sampling for Bruton's Tyrosine Kinase (BTK) inhibitors, leveraging OpenMM and TeraChem (hybrid QM/MM
-                  interface) for significantly streamlined workflows
+                  Built a Python pipeline (OpenMM, TeraChem QM/MM, RDKit) that automates SMILES to desolvation energy
+                  calculations and conformational sampling for Bruton's tyrosine kinase (BTK) inhibitors
                 </li>
                 <li class="flex items-start">
                   <svg class="w-5 h-5 text-orange-500 mr-2 flex-shrink-0 mt-0.5" fill="currentColor"
@@ -1312,8 +1487,7 @@
                       d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
                       clip-rule="evenodd" />
                   </svg>
-                  Gained proficiency in unbiased and biased ligand-based docking (MOE), successfully deploying these
-                  techniques to perform protein-ligand docking for BTK inhibitors
+                  Designed BTK inhibitors and modeled existing ones with biased and unbiased ligand docking in MOE
                 </li>
                 <li class="flex items-start">
                   <svg class="w-5 h-5 text-orange-500 mr-2 flex-shrink-0 mt-0.5" fill="currentColor"
@@ -1322,8 +1496,7 @@
                       d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
                       clip-rule="evenodd" />
                   </svg>
-                  Built robust Protein-Ligand binding free energy calculation pipelines, utilizing hybrid QM/MM
-                  techniques, to enable accurate rank-ordering of Bruton's Tyrosine Kinase (BTK) inhibitors
+                  Built hybrid QM/MM protein ligand binding free energy pipelines to rank order BTK inhibitors
                 </li>
               </ul>
             </div>
@@ -1336,6 +1509,7 @@
                 <span class="bg-orange-50 text-orange-700 text-sm px-3 py-1 rounded-full">TeraChem</span>
                 <span class="bg-orange-50 text-orange-700 text-sm px-3 py-1 rounded-full">MOE</span>
                 <span class="bg-orange-50 text-orange-700 text-sm px-3 py-1 rounded-full">QM/MM</span>
+                <span class="bg-orange-50 text-orange-700 text-sm px-3 py-1 rounded-full">RDKit</span>
               </div>
             </div>
           </div>
@@ -1350,7 +1524,7 @@
                 <h4 class="font-semibold text-gray-800 mb-2">Graduate Mentoring</h4>
                 <ul class="space-y-1 text-gray-700 text-sm">
                   <li>• GradEXCEL Program mentor (2019-2022)</li>
-                  <li>• Supervised undergraduate researchers</li>
+                  <li>• Mentored 8 students in computational chemistry and machine learning projects</li>
                   <li>• Graduate Excel Peer Mentor Award</li>
                 </ul>
               </div>
@@ -1373,7 +1547,7 @@
         <div class="container mx-auto px-4">
           <h2 class="text-4xl font-bold text-center mb-4" data-aos="fade-up">Global Research Collaboration</h2>
           <p class="text-xl text-center text-gray-600 mb-12 max-w-3xl mx-auto" data-aos="fade-up" data-aos-delay="100">
-            Working with leading researchers and institutions worldwide to advance computational chemistry
+            Co-authors and collaborators across national laboratories and universities
           </p>
 
           <!-- Map Container -->
@@ -1383,7 +1557,7 @@
           <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-12 max-w-4xl mx-auto" data-aos="fade-up"
             data-aos-delay="300">
             <div class="text-center">
-              <div class="text-4xl font-bold text-blue-600 mb-2">12</div>
+              <div class="text-4xl font-bold text-blue-600 mb-2">13</div>
               <div class="text-sm text-gray-600">Institutions</div>
             </div>
             <div class="text-center">
@@ -1395,7 +1569,7 @@
               <div class="text-sm text-gray-600">Collaborators</div>
             </div>
             <div class="text-center">
-              <div class="text-4xl font-bold text-orange-600 mb-2">7</div>
+              <div class="text-4xl font-bold text-orange-600 mb-2">9</div>
               <div class="text-sm text-gray-600">Joint Publications</div>
             </div>
           </div>
@@ -1407,7 +1581,7 @@
         <div class="container mx-auto px-4">
           <h2 class="text-4xl font-bold text-center mb-4" data-aos="fade-up">My Research Journey</h2>
           <p class="text-xl text-center text-gray-600 mb-12 max-w-3xl mx-auto" data-aos="fade-up" data-aos-delay="100">
-            From first publication to cutting-edge postdoctoral research
+            From first publication to machine learning for molecular dynamics
           </p>
 
           <!-- Timeline Container (Horizontal Scrollable) -->
@@ -1513,9 +1687,9 @@
                   <div class="timeline-card highlight">
                     <div class="research-timeline-year">2023</div>
                     <div class="timeline-icon">💼</div>
-                    <h4 class="timeline-title">CADD Intern - Frontier Medicines</h4>
+                    <h4 class="timeline-title">Drug Discovery Intern, Frontier Medicines</h4>
                     <p class="timeline-description">
-                      Virtual screening, QM/MM, and drug design<br>
+                      BTK inhibitor design, docking, and QM/MM free energy<br>
                       <span class="text-sm text-yellow-600 font-semibold">🏆 Outstanding Graduate Student Award (UC
                         Merced)</span><br>
                       <span class="text-sm text-purple-600 font-semibold">💰 XSEDE/ACCESS HPC Grant ($5,263)</span><br>
@@ -1548,16 +1722,35 @@
                 <!-- 2025: LANL Postdoc + Journal Cover -->
                 <div class="timeline-event" data-year="2025">
                   <div class="timeline-dot work"></div>
-                  <div class="timeline-card highlight current">
+                  <div class="timeline-card highlight">
                     <div class="research-timeline-year">2025</div>
                     <div class="timeline-icon">🚀</div>
                     <h4 class="timeline-title">Postdoc - Los Alamos National Laboratory</h4>
                     <p class="timeline-description">
-                      Deep Learning for Non-Adiabatic MD & Chiroptical Spectroscopy<br>
-                      <span class="text-sm text-blue-600">📄 2 Publications (2025):</span><br>
-                      <span class="text-xs">• J. Phys. Chem. Lett. (Journal Cover + Top 15% Novelty)</span><br>
-                      <span class="text-xs">• J. Phys. Chem. C. (Under Review)</span><br>
+                      ML potentials for nonadiabatic MD<br>
+                      <span class="text-sm text-blue-600">📄 J. Phys. Chem. Lett. (Journal Cover, Top 15% Novelty)</span><br>
                       <span class="text-sm text-green-600">🎤 ESP 2025 Conference (Poster)</span>
+                    </p>
+                    <span class="timeline-badge work">Work Experience</span>
+                    <span class="timeline-badge publication">Publication</span>
+                  </div>
+                </div>
+
+                <!-- 2026: Publications + MLCM-26 + Grants -->
+                <div class="timeline-event" data-year="2026">
+                  <div class="timeline-dot publication"></div>
+                  <div class="timeline-card highlight current">
+                    <div class="research-timeline-year">2026</div>
+                    <div class="timeline-icon">🚀</div>
+                    <h4 class="timeline-title">ML for Molecular Dynamics at LANL</h4>
+                    <p class="timeline-description">
+                      <span class="text-sm text-blue-600">📄 3 papers and preprints:</span><br>
+                      <span class="text-xs">• ChemRxiv: ML for nonadiabatic excited state MD (led)</span><br>
+                      <span class="text-xs">• Nano Letters: perylene diimide trimers (led, Top 10%)</span><br>
+                      <span class="text-xs">• Chem. Mater.: porphyrin polymers</span><br>
+                      <span class="text-sm text-yellow-600 font-semibold">🏆 Co-organized MLCM-26; co-organizing MLCM-27</span><br>
+                      <span class="text-sm text-purple-600 font-semibold">💰 NSF ACCESS allocation (17,000 GPU-hours)</span><br>
+                      <span class="text-sm text-green-600">🎤 ACS Spring 2026, Atlanta (Talk)</span>
                     </p>
                     <span class="timeline-badge work current">Current Position</span>
                     <span class="timeline-badge publication">Publications</span>
@@ -1586,11 +1779,11 @@
           <div class="grid grid-cols-2 md:grid-cols-5 gap-4 mt-12 max-w-4xl mx-auto" data-aos="fade-up"
             data-aos-delay="300">
             <div class="text-center bg-blue-50 rounded-lg p-4">
-              <div class="text-3xl font-bold text-blue-600">6</div>
-              <div class="text-sm text-gray-600">Years Journey</div>
+              <div class="text-3xl font-bold text-blue-600">8</div>
+              <div class="text-sm text-gray-600">Years of Research</div>
             </div>
             <div class="text-center bg-green-50 rounded-lg p-4">
-              <div class="text-3xl font-bold text-green-600">7</div>
+              <div class="text-3xl font-bold text-green-600">9</div>
               <div class="text-sm text-gray-600">Publications</div>
             </div>
             <div class="text-center bg-yellow-50 rounded-lg p-4">
@@ -1598,12 +1791,12 @@
               <div class="text-sm text-gray-600">Awards</div>
             </div>
             <div class="text-center bg-purple-50 rounded-lg p-4">
-              <div class="text-3xl font-bold text-purple-600">5</div>
+              <div class="text-3xl font-bold text-purple-600">6</div>
               <div class="text-sm text-gray-600">Conferences</div>
             </div>
             <div class="text-center bg-pink-50 rounded-lg p-4">
-              <div class="text-3xl font-bold text-pink-600">1</div>
-              <div class="text-sm text-gray-600">HPC Grant</div>
+              <div class="text-3xl font-bold text-pink-600">3</div>
+              <div class="text-sm text-gray-600">HPC Grants</div>
             </div>
           </div>
 
@@ -1613,10 +1806,23 @@
       <!-- Professional Certifications Section -->
       <section id="certifications" class="my-12">
         <h2 class="text-3xl font-bold mb-4" data-aos="fade-up">Professional Certifications</h2>
-        <p class="text-lg text-gray-600 mb-8" data-aos="fade-up" data-aos-delay="100">Continuous learning and
-          specialization in cutting-edge computational methods</p>
+        <p class="text-lg text-gray-600 mb-8" data-aos="fade-up" data-aos-delay="100">Courses in machine learning, cheminformatics, and GPU computing</p>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+          <!-- Certification 0: Microsoft AI & ML Engineering -->
+          <div
+            class="bg-gradient-to-br from-teal-50 to-green-50 rounded-lg shadow-lg p-6 border-l-4 border-teal-500 hover:shadow-xl transition-shadow duration-300"
+            data-aos="fade-up" data-aos-delay="100">
+            <div class="flex items-start">
+              <div class="flex-1">
+                <h3 class="text-xl font-semibold text-gray-900 mb-2">Microsoft AI &amp; ML Engineering</h3>
+                <p class="text-teal-700 font-semibold mb-2">Coursera</p>
+                <p class="text-gray-600 text-sm mb-3">2026</p>
+                <p class="text-gray-700 text-sm">Machine learning engineering: model training, evaluation, and deployment</p>
+              </div>
+            </div>
+          </div>
 
           <!-- Certification 1: Cheminformatics and Medicinal Chemistry -->
           <div
@@ -1676,7 +1882,7 @@
                 </svg>
               </div>
               <div class="flex-1">
-                <h3 class="text-xl font-semibold text-gray-900 mb-2">Fundamental of Accelerated Computing with CUDA
+                <h3 class="text-xl font-semibold text-gray-900 mb-2">Fundamentals of Accelerated Computing with CUDA
                   Python
                 </h3>
                 <p class="text-orange-600 font-semibold mb-2">NVIDIA</p>
@@ -1721,7 +1927,7 @@
                         target="_blank" rel="noopener noreferrer" class="text-blue-500 hover:underline">Running AIMD
                         Simulations</a></h3>
                     <p class="text-gray-700">How to run ab initio molecular dynamics (AIMD) simulations in gas, implicit
-                      and explicit Enviroments</p>
+                      and explicit environments</p>
                   </div>
                 </div>
               </div>
@@ -1762,7 +1968,7 @@
                   <div class="p-4 bg-gray-100">
                     <h3 class="text-xl font-semibold mb-2"><a href="./tutorials.html"
                         class="text-blue-500 hover:underline">More Tutorials</a></h3>
-                    <p class="text-gray-700">Hands-on Jupyter notebooks covering classical MD, AIMD, and QM/MM workflows — TeraChem, AMBER, and Gaussian.</p>
+                    <p class="text-gray-700">Hands-on Jupyter notebooks covering classical MD, AIMD, and QM/MM workflows with TeraChem, AMBER, and Gaussian.</p>
                   </div>
                 </div>
               </div>
@@ -1800,7 +2006,8 @@
       <section id="contact" class="my-12" aria-labelledby="contact-heading">
         <h2 id="contact-heading" class="text-3xl font-bold mb-4">Contact Me</h2>
         <p class="text-gray-600 mb-6 max-w-lg">
-          The fastest way to reach me is this short form. I read every submission and typically reply within a few days.
+          Email me at <a href="mailto:quantphobia@gmail.com" class="text-blue-600 hover:underline">quantphobia@gmail.com</a>,
+          or use this short form. I read every message and usually reply within a few days.
         </p>
         <a href="https://forms.gle/wVXJK2gTmzHigjNG9"
            target="_blank" rel="noopener noreferrer"
@@ -1817,7 +2024,7 @@
   <div class="fab-container" id="fabContainer">
     <!-- Main FAB Button -->
     <button class="fab-main" id="fabMain" aria-label="Quick Actions Menu">
-      <svg class="fab-icon" id="fabIcon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <svg aria-hidden="true" class="fab-icon" id="fabIcon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path>
       </svg>
     </button>
@@ -1911,7 +2118,7 @@
   <!-- Footer -->
   <footer class="bg-gray-100 py-6 mt-12">
     <div class="container mx-auto text-center">
-      <p class="text-gray-700">&copy; 2025 Ajay Khanna. All rights reserved.</p>
+      <p class="text-gray-700">&copy; 2026 Ajay Khanna. All rights reserved.</p>
     </div>
   </footer>
 
