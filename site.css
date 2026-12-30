@@ -144,6 +144,9 @@ summary{cursor:pointer;font-weight:600;color:var(--ink);margin-top:14px}
   .two,.job,.facts{grid-template-columns:minmax(0,1fr)}
   .facts{gap:2px}.facts dd{margin-bottom:14px}
   section{padding:44px 0}
-  .fab{right:16px;bottom:16px}
+  .icons{gap:2px}.icons a{width:40px}
+  .fab{right:12px;bottom:12px}
+  .fab-main{width:52px;height:52px}
+  .fab-items{right:0;bottom:64px}.fab-links{right:64px;bottom:64px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
