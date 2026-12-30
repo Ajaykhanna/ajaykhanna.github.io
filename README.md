@@ -4,4 +4,8 @@ Personal site of Ajay Khanna, computational chemist and machine learning scienti
 
 Live site: https://ajaykhanna.github.io/
 
-Static HTML served by GitHub Pages: `index.html`, `tutorials.html`, `namd_tuts.html`, with `enhanced-styles.css` and `enhanced-scripts.js`.
+Static HTML served by GitHub Pages, with no build step.
+
+- `index.html`: the homepage. Styles in `site.css`, behavior in `site.js`, the molecule viewer in `molecules.js`.
+- `tutorials.html` and `namd_tuts.html`: tutorials.
+- `citations.json`: citation counts shown on the homepage. A weekly GitHub Action (`.github/workflows/update-citations.yml`, Mondays) runs `scripts/update-citations.mjs`, which reads the public Google Scholar profile and commits new numbers when they change. It can also be run by hand from the Actions tab.
