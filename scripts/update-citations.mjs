@@ -10,7 +10,7 @@ const PROFILE = `https://scholar.google.com/citations?user=${USER}&hl=en&pagesiz
 const OUT = new URL("../citations.json", import.meta.url);
 
 const decode = (s) => s.replace(/<[^>]+>/g, "")
-  .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n))
+  .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n)).replace(/[\u2010\u2011]/g, "-")
   .replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&").trim();
 
 export function parse(html) {
