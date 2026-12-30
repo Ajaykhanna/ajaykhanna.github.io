@@ -71,6 +71,7 @@ figcaption{margin-top:10px;font-size:.9375rem;line-height:1.45;color:var(--quiet
 .pubs h4{font:600 1.1875rem/1.35 var(--serif);margin:0;color:var(--ink)}
 .badges{display:inline-flex;flex-wrap:wrap;gap:6px;margin:8px 0 6px}
 .badges span{font-size:.875rem;font-weight:600;line-height:1;padding:5px 9px;border-radius:5px;background:var(--blue-tint);color:#22369a}
+.badges [hidden]{display:none}
 .badges .j{background:var(--ink);color:var(--white)}
 .me{color:var(--ink);font-weight:700;text-decoration:underline;text-underline-offset:.18em}
 blockquote{margin:8px 0 0;padding-left:14px;border-left:3px solid var(--rule)}

@@ -137,3 +137,25 @@
     document.head.append(css, js);
   }, { rootMargin: "600px" }).observe(el);
 })();
+
+// Citation counts: a weekly job saves them from Google Scholar into citations.json.
+// Read the newest copy from the repository, then the one published with the site.
+// If neither loads, the numbers written into the page stay.
+(async function () {
+  const sources = location.hostname === "localhost" ? ["citations.json"]
+    : ["https://raw.githubusercontent.com/Ajaykhanna/ajaykhanna.github.io/main/citations.json", "citations.json"];
+  let data;
+  for (const url of sources) {
+    try { const r = await fetch(url); if (r.ok) { data = await r.json(); break; } } catch (e) { /* try the next one */ }
+  }
+  if (!data || !(data.total > 0)) return;
+  const key = (t) => t.toLowerCase().replace(/[^a-z0-9]/g, "");
+  const counts = Object.fromEntries(Object.entries(data.papers).map(([t, n]) => [key(t), n]));
+  document.getElementById("cite-total").textContent = data.total;
+  document.getElementById("cite-date").textContent = new Date(data.updated + "T12:00:00").toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" });
+  document.querySelectorAll(".pubs > li").forEach((li) => {
+    const n = counts[key(li.querySelector("h4").textContent)], badge = li.querySelector(".cites");
+    if (n === undefined) return;
+    badge.textContent = "Citations: " + n; badge.hidden = n < 1;
+  });
+})();
