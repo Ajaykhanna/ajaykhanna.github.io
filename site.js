@@ -94,3 +94,46 @@
     ask();
   });
 })();
+
+// Collaboration map: Leaflet loads only when the reader gets near it
+(function () {
+  const el = document.getElementById("map"), places = window.COLLABORATORS;
+  if (!el || !places) return;
+  const CDN = "https://unpkg.com/leaflet@1.9.4/dist/leaflet";
+  const US = [[39.8, -98.6], 4];
+  function build() {
+    const map = L.map(el, { scrollWheelZoom: false });
+    // OpenStreetMap needs the site address as referrer, so tiles are blocked on file:// pages
+    if (location.protocol === "file:") {
+      el.classList.add("no-tiles");
+    }
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+      maxZoom: 19, referrerPolicy: "strict-origin-when-cross-origin",
+    }).addTo(map);
+    const home = places.find((p) => p.home);
+    places.filter((p) => !p.home).forEach((p) => L.polyline([home.at, p.at], { color: "#2b45c4", weight: 2, opacity: 0.45, dashArray: "4 8", interactive: false }).addTo(map));
+    places.forEach((p) => {
+      const box = document.createElement("div");
+      const add = (tag, text, to) => { const n = document.createElement(tag); n.textContent = text; to.appendChild(n); return n; };
+      add("strong", p.name, box); add("p", p.city, box); add("p", "With " + p.who, box);
+      const ul = add("ul", "", box); p.papers.forEach((t) => add("li", t, ul));
+      L.circleMarker(p.at, { radius: p.home ? 11 : 8, fillColor: p.home ? "#d8433b" : "#2b45c4", color: "#fff", weight: 2, fillOpacity: 0.95 })
+        .bindTooltip(p.name).bindPopup(box).addTo(map);
+    });
+    const views = { us: () => map.setView(...US), world: () => map.fitBounds(places.map((p) => p.at), { padding: [30, 30] }) };
+    document.querySelectorAll("[data-view]").forEach((b) => b.addEventListener("click", () => views[b.dataset.view]()));
+    views.us();
+  }
+  new IntersectionObserver((seen, watcher) => {
+    if (!seen.some((s) => s.isIntersecting)) return;
+    watcher.disconnect();
+    const css = document.createElement("link");
+    css.rel = "stylesheet"; css.href = CDN + ".css"; css.crossOrigin = "";
+    css.integrity = "sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=";
+    const js = document.createElement("script");
+    js.src = CDN + ".js"; js.crossOrigin = ""; js.integrity = "sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=";
+    js.onload = build;
+    document.head.append(css, js);
+  }, { rootMargin: "600px" }).observe(el);
+})();

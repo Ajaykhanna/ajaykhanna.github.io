@@ -3,3 +3,4 @@ node_modules/
 .DS_Store
 tailwind-input.css
 old_site_backup/
+preview_site.bat
