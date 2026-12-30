@@ -160,7 +160,7 @@ summary{cursor:pointer;font-weight:600;color:var(--ink);margin-top:14px}
   .story{gap:22px;margin-top:44px}
 }
 @media (max-width:640px){
-  .wrap{padding:0 18px}
+  .wrap{padding-left:18px;padding-right:18px}
   .intro h1{font-size:2.625rem}
   .news{padding:22px 20px 8px}
   .news li{grid-template-columns:minmax(0,1fr);gap:2px}

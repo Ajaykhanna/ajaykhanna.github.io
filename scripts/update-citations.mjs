@@ -1,6 +1,6 @@
 // Reads citation counts from Ajay's public Google Scholar profile into citations.json.
 // One request per run. If Scholar refuses or the page looks wrong, the last good
-// numbers stay in place; the run fails only once they are more than 45 days old.
+// numbers stay in place. The file is rewritten only when a count changes.
 //   node scripts/update-citations.mjs            fetch the profile
 //   node scripts/update-citations.mjs page.html  read a saved copy instead (for testing)
 import { readFile, writeFile } from "node:fs/promises";
@@ -37,12 +37,13 @@ async function main() {
     }
     const now = parse(html);
     if (now.total < old.total / 2) throw new Error(`total fell from ${old.total} to ${now.total}, which looks wrong`);
+    const same = JSON.stringify(now) === JSON.stringify({ total: old.total, hIndex: old.hIndex, papers: old.papers });
+    if (same) { console.log(`Citations: ${now.total} (unchanged since ${old.updated})`); return; }
     await writeFile(OUT, JSON.stringify({ updated: new Date().toISOString().slice(0, 10), ...now }, null, 2) + "\n");
     console.log(`Citations: ${now.total}`);
   } catch (err) {
-    const age = Math.floor((Date.now() - Date.parse(old.updated)) / 864e5);
-    console.log(`::warning::Kept the numbers from ${old.updated} (${age} days old): ${err.message}`);
-    if (age > 45) process.exitCode = 1;
+    console.log(`::warning::Kept the numbers from ${old.updated}: ${err.message}`);
+    process.exitCode = 1;
   }
 }
 main();
