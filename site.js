@@ -1,0 +1,96 @@
+// Year filter for the publication list
+(function () {
+  const items = [...document.querySelectorAll(".pubs > li")];
+  const buttons = [...document.querySelectorAll(".years button")];
+  const status = document.getElementById("pub-status");
+  buttons.forEach((b) => b.addEventListener("click", () => {
+    const y = b.dataset.year;
+    buttons.forEach((o) => o.setAttribute("aria-pressed", String(o === b)));
+    items.forEach((i) => { i.hidden = y !== "all" && i.dataset.year !== y; });
+    status.textContent = items.filter((i) => !i.hidden).length + " publications shown";
+  }));
+})();
+
+// Molecule viewer: draws a structure on a canvas and turns it when dragged
+(function () {
+  const COLOR = ["#4a4f63", "#e4e7ef", "#2b45c4", "#d8433b", "#8f86d8"];
+  const RADIUS = [0.36, 0.22, 0.38, 0.38, 0.62];
+  function sprite(color) {
+    const c = document.createElement("canvas"); c.width = c.height = 64;
+    const g = c.getContext("2d");
+    g.beginPath(); g.arc(32, 32, 31, 0, 7); g.fillStyle = color; g.fill();
+    const s = g.createRadialGradient(23, 20, 2, 32, 32, 32);
+    s.addColorStop(0, "rgba(255,255,255,.75)"); s.addColorStop(0.35, "rgba(255,255,255,.12)");
+    s.addColorStop(0.7, "rgba(0,0,0,0)"); s.addColorStop(1, "rgba(10,12,40,.38)");
+    g.fillStyle = s; g.fill();
+    return c;
+  }
+  const SPRITES = COLOR.map(sprite);
+
+  document.querySelectorAll("canvas[data-molecule]").forEach((cv) => {
+    const m = window.MOLECULES && window.MOLECULES[cv.dataset.molecule];
+    if (!m) return;
+    const n = m.e.length, g = cv.getContext("2d");
+    let ax = +cv.dataset.tilt, ay = +cv.dataset.turn, queued = false;
+    let spanX = 0, spanY = 0;
+    for (let i = 0; i < n; i++) {
+      spanX = Math.max(spanX, Math.hypot(m.p[3 * i], m.p[3 * i + 2]) / 100);
+      spanY = Math.max(spanY, Math.abs(m.p[3 * i + 1]) / 100);
+    }
+    function draw() {
+      queued = false;
+      const d = Math.min(window.devicePixelRatio || 1, 2), w = cv.clientWidth, h = cv.clientHeight;
+      if (!w) return;
+      if (cv.width !== Math.round(w * d)) { cv.width = Math.round(w * d); cv.height = Math.round(h * d); }
+      g.setTransform(d, 0, 0, d, 0, 0); g.clearRect(0, 0, w, h);
+      const k = Math.min(w / (2 * spanX + 2), h / (2 * spanY + 5));
+      const cx = Math.cos(ax), sx = Math.sin(ax), cy = Math.cos(ay), sy = Math.sin(ay);
+      const P = new Float32Array(3 * n), list = [];
+      for (let i = 0; i < n; i++) {
+        const x = m.p[3 * i] / 100, y = m.p[3 * i + 1] / 100, z = m.p[3 * i + 2] / 100;
+        const x1 = cy * x + sy * z, z1 = -sy * x + cy * z;
+        P[3 * i] = w / 2 + k * x1; P[3 * i + 1] = h / 2 - k * (cx * y - sx * z1);
+        P[3 * i + 2] = sx * y + cx * z1;
+        list.push([P[3 * i + 2], i, -1]);
+      }
+      for (let b = 0; b < m.b.length; b += 2) {
+        const i = m.b[b], j = m.b[b + 1];
+        list.push([(P[3 * i + 2] + P[3 * j + 2]) / 2 - 0.05, i, j]);
+      }
+      list.sort((a, b) => a[0] - b[0]);
+      const near = list[list.length - 1][0], far = list[0][0];
+      g.lineCap = "round";
+      for (const [z, i, j] of list) {
+        g.globalAlpha = 0.5 + 0.5 * (z - far) / (near - far || 1);
+        if (j < 0) {
+          const e = +m.e[i], r = RADIUS[e] * k;
+          const fade = g.globalAlpha;
+          g.globalAlpha = 1; g.fillStyle = "#fff"; g.beginPath(); g.arc(P[3 * i], P[3 * i + 1], r * 0.95, 0, 7); g.fill();
+          g.globalAlpha = fade;
+          g.drawImage(SPRITES[e], P[3 * i] - r, P[3 * i + 1] - r, 2 * r, 2 * r);
+        } else {
+          g.strokeStyle = "#858a9e"; g.lineWidth = 0.17 * k;
+          g.beginPath(); g.moveTo(P[3 * i], P[3 * i + 1]); g.lineTo(P[3 * j], P[3 * j + 1]); g.stroke();
+        }
+      }
+      g.globalAlpha = 1;
+    }
+    const ask = () => { if (!queued) { queued = true; requestAnimationFrame(draw); } };
+    const clamp = () => { ax = Math.max(-1.57, Math.min(1.57, ax)); };
+    let last = null;
+    cv.addEventListener("pointerdown", (e) => { last = [e.clientX, e.clientY]; cv.setPointerCapture(e.pointerId); });
+    cv.addEventListener("pointermove", (e) => {
+      if (!last) return;
+      ay += (e.clientX - last[0]) * 0.01; ax += (e.clientY - last[1]) * 0.01; clamp();
+      last = [e.clientX, e.clientY]; ask();
+    });
+    ["pointerup", "pointercancel"].forEach((t) => cv.addEventListener(t, () => { last = null; }));
+    cv.addEventListener("keydown", (e) => {
+      const s = { ArrowLeft: [0, -0.15], ArrowRight: [0, 0.15], ArrowUp: [-0.15, 0], ArrowDown: [0.15, 0] }[e.key];
+      if (!s) return;
+      e.preventDefault(); ax += s[0]; ay += s[1]; clamp(); ask();
+    });
+    new ResizeObserver(ask).observe(cv);
+    ask();
+  });
+})();
