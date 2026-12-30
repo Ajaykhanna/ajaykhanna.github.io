@@ -131,13 +131,36 @@ summary{cursor:pointer;font-weight:600;color:var(--ink);margin-top:14px}
 @media (hover:none){.fab-items span{opacity:1}}
 @media print{.fab{display:none}}
 
+/* Tutorials page */
+.bar{background:var(--white);border-bottom:1px solid var(--rule)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;min-height:60px;font-weight:600}
+.home{display:inline-flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-family:var(--serif);font-size:1.25rem}
+.home img{border-radius:50%}
+.tut-head{padding-top:52px;padding-bottom:44px}
+.tut-head h1{font-size:3.25rem;letter-spacing:-.015em}
+.tut-head .lead{margin:12px 0 0;max-width:40em}
+.filter{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:26px}
+.filter label{font-weight:600;color:var(--ink)}
+.filter input{flex:0 1 22em;min-width:0;font:inherit;padding:8px 14px;border:1px solid var(--rule);border-radius:99px;background:var(--white);color:var(--ink)}
+.filter input:focus{border-color:var(--blue);outline:none;box-shadow:0 0 0 3px var(--blue-tint)}
+#tut-status{color:var(--quiet)}
+.tuts{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px;margin-top:24px}
+.tut{background:var(--white);border-radius:14px;padding:22px 24px}
+.tut[hidden],section[hidden]{display:none}
+.tut h3{font-size:1.3125rem}
+.tut h3 a{color:var(--ink)}
+.tut h3 a:hover{color:var(--blue)}
+.tut p{margin-top:8px}
+.tut .tags{color:var(--quiet);font-size:.9375rem}
+#featured .tut{border-left:4px solid var(--blue)}
+
 @media (max-width:920px){
   .top,.story{grid-template-columns:minmax(0,1fr)}
   .top{gap:44px;padding-top:36px;padding-bottom:44px}
   .story{gap:22px;margin-top:44px}
 }
 @media (max-width:640px){
-  .wrap{padding:0 18px}
+  .wrap{padding-left:18px;padding-right:18px}
   .intro h1{font-size:2.625rem}
   .news{padding:22px 20px 8px}
   .news li{grid-template-columns:minmax(0,1fr);gap:2px}
@@ -146,6 +169,8 @@ summary{cursor:pointer;font-weight:600;color:var(--ink);margin-top:14px}
   section{padding:44px 0}
   .icons{gap:2px}.icons a{width:40px}
   .fab{right:12px;bottom:12px}
+  .tut-head h1{font-size:2.625rem}
+  .tuts{grid-template-columns:minmax(0,1fr)}
   .fab-main{width:52px;height:52px}
   .fab-items{right:0;bottom:64px}.fab-links{right:64px;bottom:64px}
 }
