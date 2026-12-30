@@ -1,232 +1,187 @@
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Computational Chemistry Tutorials - Ajay Khanna</title>
-    <meta name="description"
-        content="Free computational chemistry tutorials covering molecular dynamics, quantum mechanics, NAMD, Gaussian, Python, and more by Ajay Khanna">
-    <meta name="author" content="Ajay Khanna">
-    <meta name="keywords"
-        content="computational chemistry tutorials, molecular dynamics, NAMD tutorials, Gaussian tutorials, Python chemistry, DFT tutorials">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://ajaykhanna.github.io/tutorials.html">
+  <meta charset="UTF-8">
+  <title>Computational Chemistry Tutorials | Ajay Khanna</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Free computational chemistry tutorials by Ajay Khanna: nonadiabatic dynamics, machine learning for chemistry, quantum chemistry, spectroscopy, MD and CUDA.">
+  <meta name="author" content="Ajay Khanna">
+  <meta name="theme-color" content="#f5f6f8">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://ajaykhanna.github.io/tutorials.html">
+  <link rel="icon" type="image/png" sizes="96x96" href="images/favicon-96.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ajaykhanna.github.io/tutorials.html">
+  <meta property="og:title" content="Computational Chemistry Tutorials | Ajay Khanna">
+  <meta property="og:description" content="Free computational chemistry tutorials by Ajay Khanna: nonadiabatic dynamics, machine learning for chemistry, quantum chemistry, spectroscopy, MD and CUDA.">
+  <meta property="og:image" content="https://ajaykhanna.github.io/images/ajay-khanna-card.jpg">
+  <meta property="og:site_name" content="Ajay Khanna - Computational Chemistry Portfolio">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@samdig">
 
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://ajaykhanna.github.io/tutorials.html">
-    <meta property="og:title" content="Computational Chemistry Tutorials - Ajay Khanna">
-    <meta property="og:description"
-        content="Free computational chemistry tutorials covering molecular dynamics, quantum mechanics, and more">
+  <!-- Google Analytics 4 (GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8LEL36ZKV3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-8LEL36ZKV3', {
+      'send_page_view': true,
+      'anonymize_ip': true
+    });
+  </script>
 
-    <!-- Google Analytics 4 (GA4) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-8LEL36ZKV3"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-8LEL36ZKV3', {
-            'send_page_view': true,
-            'anonymize_ip': true
-        });
-    </script>
-
-    <link rel="stylesheet" href="style.css">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.5.0/styles/default.min.css">
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.5.0/highlight.min.js"></script>
-    <script src="script_tutorials.js" defer></script>
-    <style>
-        .horizontal-scroll-container {
-            display: flex;
-            overflow-x: auto;
-            white-space: wrap;
-            scroll-behavior: smooth;
-        }
-
-        .tutorial-content {
-            flex: 0 0 auto;
-            width: auto;
-            height: 400px;
-            padding: 20px;
-            background-color: #f8fafc;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-            margin: 10px;
-            overflow-x: scroll;
-            white-space: wrap;
-            text-wrap: wrap;
-        }
-
-        .close-btn {
-            cursor: pointer;
-            color: #ff0000;
-            font-weight: bold;
-            margin-bottom: 20px;
-        }
-
-        .code-box {
-            background-color: #e6e2e2;
-            color: #000000;
-            padding: 15px;
-            border-radius: 5px;
-            overflow-x: auto;
-            margin: 20px 0;
-        }
-    </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Source+Sans+3:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="site.css?v=20261230f">
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "CollectionPage",
+ "@id": "https://ajaykhanna.github.io/tutorials.html",
+ "url": "https://ajaykhanna.github.io/tutorials.html",
+ "name": "Computational Chemistry Tutorials | Ajay Khanna",
+ "description": "Free computational chemistry tutorials by Ajay Khanna: nonadiabatic dynamics, machine learning for chemistry, quantum chemistry, spectroscopy, MD and CUDA.",
+ "author": {
+  "@id": "https://ajaykhanna.github.io/#person",
+  "@type": "Person",
+  "name": "Ajay Khanna",
+  "url": "https://ajaykhanna.github.io/"
+ },
+ "mainEntity": {
+  "@type": "ItemList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "url": "https://ajaykhanna.github.io/namd_tuts.html",
+    "name": "Beyond Born-Oppenheimer: nonadiabatic molecular dynamics"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "url": "https://github.com/Ajaykhanna/Machine_Learning_with_Chemistry",
+    "name": "Machine learning with chemistry"
+   },
+   {
+    "@type": "ListItem",
+    "position": 3,
+    "url": "https://github.com/Ajaykhanna/Cheminformatics",
+    "name": "Cheminformatics"
+   },
+   {
+    "@type": "ListItem",
+    "position": 4,
+    "url": "https://github.com/Ajaykhanna/Quantum_Mechanics_Projects",
+    "name": "Quantum mechanics projects"
+   },
+   {
+    "@type": "ListItem",
+    "position": 5,
+    "url": "https://github.com/Ajaykhanna/Excitonic_Coupling",
+    "name": "Excitonic coupling"
+   },
+   {
+    "@type": "ListItem",
+    "position": 6,
+    "url": "https://github.com/Ajaykhanna/Franck-Condon",
+    "name": "Franck-Condon spectra"
+   },
+   {
+    "@type": "ListItem",
+    "position": 7,
+    "url": "https://github.com/Ajaykhanna/Molecular_Dynamics_101",
+    "name": "Molecular dynamics 101"
+   },
+   {
+    "@type": "ListItem",
+    "position": 8,
+    "url": "https://github.com/Ajaykhanna/drug_discovery",
+    "name": "Drug discovery"
+   },
+   {
+    "@type": "ListItem",
+    "position": 9,
+    "url": "https://github.com/Ajaykhanna/Amber-Organic-Solvent-Box",
+    "name": "Organic solvent boxes for Amber"
+   },
+   {
+    "@type": "ListItem",
+    "position": 10,
+    "url": "https://github.com/Ajaykhanna/hydrogen_bonding_analysis",
+    "name": "Hydrogen bonding analysis"
+   },
+   {
+    "@type": "ListItem",
+    "position": 11,
+    "url": "https://github.com/Ajaykhanna/cuda_with_coffee",
+    "name": "CUDA with coffee"
+   }
+  ]
+ },
+ "breadcrumb": {
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "Home",
+    "item": "https://ajaykhanna.github.io/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Tutorials",
+    "item": "https://ajaykhanna.github.io/tutorials.html"
+   }
+  ]
+ }
+}
+  </script>
 </head>
 
-<body class="font-sans leading-normal tracking-normal text-gray-900">
-    <!-- Navigation Bar -->
-    <nav class="bg-white fixed w-full z-10 top-0 shadow">
-        <div class="w-full container mx-auto flex flex-wrap items-center justify-between mt-0 py-2">
-            <img src="./images/head_img_ajay.png" alt="Profile Picture" class="h-10 w-10 rounded-full mr-2">
-            <div class="pl-4">
-                <a class="text-gray-900 text-base xl:text-xl no-underline hover:no-underline font-bold" href="#">
-                    Ajay Khanna
-                </a>
-            </div>
-            <div class="block lg:hidden pr-4">
-                <button id="nav-toggle"
-                    class="flex items-center p-1 text-gray-900 hover:text-blue-500 focus:outline-none focus:shadow-outline">
-                    <svg class="fill-current h-6 w-6" viewBox="0 0 20 20">
-                        <path d="M0 3h20v2H0zM0 9h20v2H0zM0 15h20v2H0z" />
-                    </svg>
-                </button>
-            </div>
-            <div class="w-full flex-grow lg:flex lg:items-center lg:w-auto hidden lg:block mt-2 lg:mt-0 bg-white z-20"
-                id="nav-content">
-                <ul class="list-reset lg:flex justify-end flex-1 items-center">
-                    <li class="mr-3">
-                        <a class="nav-item inline-block py-2 px-4 text-gray-900 hover:text-blue-500 hover:shadow-lg hover:scale-105 rounded-lg transform transition duration-300 ease-in-out active:scale-95"
-                            href="index.html#about">About</a>
-                    </li>
-                    <li class="mr-3">
-                        <a class="nav-item inline-block py-2 px-4 text-gray-900 hover:text-blue-500 hover:shadow-lg hover:scale-105 rounded-lg transform transition duration-300 ease-in-out active:scale-95"
-                            href="index.html#projects">Projects</a>
-                    </li>
-                    <li class="mr-3">
-                        <a class="nav-item inline-block py-2 px-4 text-gray-900 hover:text-blue-500 hover:shadow-lg hover:scale-105 rounded-lg transform transition duration-300 ease-in-out active:scale-95"
-                            href="index.html#skills">Skills</a>
-                    </li>
-                    <li class="mr-3">
-                        <a class="nav-item inline-block py-2 px-4 text-gray-900 hover:text-blue-500 hover:shadow-lg hover:scale-105 rounded-lg transform transition duration-300 ease-in-out active:scale-95"
-                            href="index.html#experience">Experience</a>
-                    </li>
-                    <li class="mr-3">
-                        <a class="nav-item inline-block py-2 px-4 text-gray-900 hover:text-blue-500 hover:shadow-lg hover:scale-105 rounded-lg transform transition duration-300 ease-in-out active:scale-95"
-                            href="index.html#tutorials">Tutorials</a>
-                    </li>
-                    <li class="mr-3">
-                        <a class="nav-item inline-block py-2 px-4 text-gray-900 hover:text-blue-500 hover:shadow-lg hover:scale-105 rounded-lg transform transition duration-300 ease-in-out active:scale-95"
-                            href="index.html#cv">CV</a>
-                    </li>
-                    <li class="mr-3">
-                        <a class="nav-item inline-block py-2 px-4 text-gray-900 hover:text-blue-500 hover:shadow-lg hover:scale-105 rounded-lg transform transition duration-300 ease-in-out active:scale-95"
-                            href="index.html#contact">Contact</a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </nav>
+<body>
+<a class="skip" href="#featured">Skip to tutorials</a>
+<div class="bar"><div class="wrap"><a class="home" href="./"><img src="images/ajay-khanna-560.jpg" width="36" height="36" alt="">Ajay Khanna</a><a href="./#contact">Contact</a></div></div>
+<header class="wrap tut-head">
+<h1>Tutorials</h1>
+<p class="lead">Notes, notebooks and code from my work in computational chemistry, shared so others can learn from them. The first one lives on this site; the rest are GitHub repositories you can clone and run.</p>
+<p class="filter"><label for="tut-filter">Filter tutorials</label><input id="tut-filter" type="search" placeholder="Try CUDA, AMBER or spectra" autocomplete="off"><span id="tut-status" role="status"></span></p>
+</header>
 
-    <header class="bg-gradient-to-r from-green-900 to-indigo-600 text-white py-6 mt-16">
-        <div class="container mx-auto px-6 flex justify-between items-center">
-            <h1 class="text-3xl font-bold">Tutorials on Quantum Mechanics & Molecular Dynamics Simulations</h1>
-            <a href="index.html" class="text-white hover:text-gray-200">Back to Home</a>
-        </div>
-    </header>
+<main>
+<section id="featured"><div class="wrap"><h2>On this site</h2><ul class="tuts">
+<li class="tut"><h3><a href="namd_tuts.html">Beyond Born-Oppenheimer: nonadiabatic molecular dynamics</a></h3><p>An interactive introduction to nonadiabatic molecular dynamics: why it is needed, potential energy surfaces, how trajectory surface hopping works step by step, and where machine learning comes in.</p><p class="tags">NAMD, Surface hopping, Machine learning</p></li>
+</ul></div></section>
+<section><div class="wrap"><h2>Machine learning and cheminformatics</h2><ul class="tuts"><li class="tut"><h3><a href="https://github.com/Ajaykhanna/Machine_Learning_with_Chemistry" target="_blank" rel="noopener noreferrer">Machine learning with chemistry</a></h3><p>Notebooks that use machine learning to predict chemical properties, starting with a decision tree that spots carbonyl groups in IR spectra. Chemical intuition stays at the center.</p><p class="tags">Python, scikit-learn, Jupyter</p></li>
+<li class="tut"><h3><a href="https://github.com/Ajaykhanna/Cheminformatics" target="_blank" rel="noopener noreferrer">Cheminformatics</a></h3><p>Virtual screening, similarity search and conformer generation, with ways to present the results.</p><p class="tags">RDKit, Virtual screening, Jupyter</p></li></ul></div></section>
+<section><div class="wrap"><h2>Quantum chemistry and spectroscopy</h2><ul class="tuts"><li class="tut"><h3><a href="https://github.com/Ajaykhanna/Quantum_Mechanics_Projects" target="_blank" rel="noopener noreferrer">Quantum mechanics projects</a></h3><p>Scripts and tutorials for TeraChem, Gaussian, ORCA and Psi4: input file generation, vibronic spectra, charge transfer calculations and output analysis.</p><p class="tags">TeraChem, Gaussian, ORCA, Psi4</p></li>
+<li class="tut"><h3><a href="https://github.com/Ajaykhanna/Excitonic_Coupling" target="_blank" rel="noopener noreferrer">Excitonic coupling</a></h3><p>How to compute the excitonic coupling between two molecules with several coupling schemes.</p><p class="tags">Excitons, TDDFT, Python</p></li>
+<li class="tut"><h3><a href="https://github.com/Ajaykhanna/Franck-Condon" target="_blank" rel="noopener noreferrer">Franck-Condon spectra</a></h3><p>Franck-Condon stick spectra for a diatomic molecule (CO): the first 50 vibrational states and how temperature changes the Boltzmann populations.</p><p class="tags">Vibronic spectra, DFT, Jupyter</p></li></ul></div></section>
+<section><div class="wrap"><h2>Molecular dynamics and drug discovery</h2><ul class="tuts"><li class="tut"><h3><a href="https://github.com/Ajaykhanna/Molecular_Dynamics_101" target="_blank" rel="noopener noreferrer">Molecular dynamics 101</a></h3><p>Lessons from my PhD: GAFF force field parameterization with RESP charges from Gaussian, the basic energy terms, and the algorithms that move a system forward in time.</p><p class="tags">AMBER, Force fields, Python</p></li>
+<li class="tut"><h3><a href="https://github.com/Ajaykhanna/drug_discovery" target="_blank" rel="noopener noreferrer">Drug discovery</a></h3><p>Classical MD of the green fluorescent protein and free energies from thermodynamic integration in Amber.</p><p class="tags">AMBER, Free energy, Proteins</p></li>
+<li class="tut"><h3><a href="https://github.com/Ajaykhanna/Amber-Organic-Solvent-Box" target="_blank" rel="noopener noreferrer">Organic solvent boxes for Amber</a></h3><p>Pre-equilibrated acetonitrile, benzene and cyclohexane boxes and droplets, with how each was built and its size, density and atom count.</p><p class="tags">AMBER, Solvation</p></li>
+<li class="tut"><h3><a href="https://github.com/Ajaykhanna/hydrogen_bonding_analysis" target="_blank" rel="noopener noreferrer">Hydrogen bonding analysis</a></h3><p>Measuring hydrogen bond lengths and angles between a dye and the solvent around it along an MD trajectory.</p><p class="tags">MD analysis, Jupyter</p></li></ul></div></section>
+<section><div class="wrap"><h2>GPU programming</h2><ul class="tuts"><li class="tut"><h3><a href="https://github.com/Ajaykhanna/cuda_with_coffee" target="_blank" rel="noopener noreferrer">CUDA with coffee</a></h3><p>Small C++/CUDA and Python/Numba programs: vector addition, unified memory, prefetching and matrix multiplication on the GPU.</p><p class="tags">CUDA, C++, Numba</p></li></ul></div></section>
+</main>
 
-    <main id="main-container" class="container mx-auto my-12 px-6">
-        <!-- Search Bar -->
-        <section class="my-8">
-            <div class="flex justify-center">
-                <input id="search-input" type="text" placeholder="Search tutorials..."
-                    class="w-full max-w-md px-4 py-2 border rounded-lg focus:outline-none focus:border-blue-500">
-                <button onclick="searchTutorials()"
-                    class="ml-2 bg-blue-500 text-white px-4 py-2 rounded-lg hover:bg-blue-600 transition duration-300 ease-in-out">Search</button>
-            </div>
-        </section>
-
-        <!-- Tutorials Grid Section -->
-        <section class="my-12">
-            <h2 class="text-3xl font-bold mb-8 text-blue-600">Explore Our Tutorials</h2>
-            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
-                <!-- Example Tutorial Card -->
-                <div
-                    class="tutorial-card bg-white rounded-lg shadow-lg p-4 hover:shadow-2xl transition duration-300 ease-in-out">
-                    <h3 class="text-xl font-semibold mb-2">Quantum Mechanics Basics</h3>
-                    <p class="text-gray-700 mb-4">Learn the fundamentals of quantum mechanics using Gaussian and
-                        TeraChem.</p>
-                    <div class="tags text-sm text-gray-500 mb-2">Tags: Quantum Mechanics, Gaussian, Basics</div>
-                    <p class="text-gray-600 mb-4">This tutorial will cover wave functions, Schrödinger's equation, and
-                        practical examples of how to set up calculations in Gaussian software.</p>
-                    <a href="#" class="text-blue-500 hover:underline">Read More</a>
-                </div>
-                <!-- Repeat the Tutorial Card for each tutorial -->
-                <div
-                    class="tutorial-card bg-white rounded-lg shadow-lg p-4 hover:shadow-2xl transition duration-300 ease-in-out">
-                    <h3 class="text-xl font-semibold mb-2">Molecular Dynamics with GROMACS</h3>
-                    <p class="text-gray-700 mb-4">Step-by-step guide on running MD simulations using GROMACS.</p>
-                    <div class="tags text-sm text-gray-500 mb-2">Tags: Molecular Dynamics, GROMACS, Simulations</div>
-                    <p class="text-gray-600 mb-4">This tutorial will guide you through the entire process of setting up
-                        a molecular dynamics simulation, from installation of GROMACS to performing analysis of the
-                        results.</p>
-                    <a href="#" class="text-blue-500 hover:underline">Read More</a>
-                </div>
-                <div
-                    class="tutorial-card bg-white rounded-lg shadow-lg p-4 hover:shadow-2xl transition duration-300 ease-in-out">
-                    <h3 class="text-xl font-semibold mb-2">Hybrid QM/MM Simulations</h3>
-                    <p class="text-gray-700 mb-4">Learn how to set up and run hybrid QM/MM simulations effectively.</p>
-                    <div class="tags text-sm text-gray-500 mb-2">Tags: Hybrid, QM/MM, Simulations</div>
-                    <a href="#" class="text-blue-500 hover:underline">Read More</a>
-                </div>
-                <div
-                    class="tutorial-card bg-white rounded-lg shadow-lg p-4 hover:shadow-2xl transition duration-300 ease-in-out">
-                    <h3 class="text-xl font-semibold mb-2">Hybrid QM/MM Simulations</h3>
-                    <p class="text-gray-700 mb-4">Learn how to set up and run hybrid QM/MM simulations effectively.</p>
-                    <div class="tags text-sm text-gray-500 mb-2">Tags: Hybrid, QM/MM, Simulations</div>
-                    <a href="#" class="text-blue-500 hover:underline">Read More</a>
-                </div>
-                <div
-                    class="tutorial-card bg-white rounded-lg shadow-lg p-4 hover:shadow-2xl transition duration-300 ease-in-out">
-                    <h3 class="text-xl font-semibold mb-2">Hybrid QM/MM Simulations</h3>
-                    <p class="text-gray-700 mb-4">Learn how to set up and run hybrid QM/MM simulations effectively.</p>
-                    <div class="tags text-sm text-gray-500 mb-2">Tags: Hybrid, QM/MM, Simulations</div>
-                    <a href="#" class="text-blue-500 hover:underline">Read More</a>
-                </div>
-                <div
-                    class="tutorial-card bg-white rounded-lg shadow-lg p-4 hover:shadow-2xl transition duration-300 ease-in-out">
-                    <h3 class="text-xl font-semibold mb-2">Hybrid QM/MM Simulations</h3>
-                    <p class="text-gray-700 mb-4">Learn how to set up and run hybrid QM/MM simulations effectively.</p>
-                    <div class="tags text-sm text-gray-500 mb-2">Tags: Hybrid, QM/MM, Simulations</div>
-                    <a href="#" class="text-blue-500 hover:underline">Read More</a>
-                </div>
-                <div
-                    class="tutorial-card bg-white rounded-lg shadow-lg p-4 hover:shadow-2xl transition duration-300 ease-in-out">
-                    <h3 class="text-xl font-semibold mb-2">Hybrid QM/MM Simulations</h3>
-                    <p class="text-gray-700 mb-4">Learn how to set up and run hybrid QM/MM simulations effectively.</p>
-                    <div class="tags text-sm text-gray-500 mb-2">Tags: Hybrid, QM/MM, Simulations</div>
-                    <a href="#" class="text-blue-500 hover:underline">Read More</a>
-                </div>
-                <div
-                    class="tutorial-card bg-white rounded-lg shadow-lg p-4 hover:shadow-2xl transition duration-300 ease-in-out">
-                    <h3 class="text-xl font-semibold mb-2">Hybrid QM/MM Simulations</h3>
-                    <p class="text-gray-700 mb-4">Learn how to set up and run hybrid QM/MM simulations effectively.</p>
-                    <div class="tags text-sm text-gray-500 mb-2">Tags: Hybrid, QM/MM, Simulations</div>
-                    <a href="#" class="text-blue-500 hover:underline">Read More</a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Tutorial Section for Detailed View -->
-        <section id="tutorial-section" class="container mx-auto px-6" style="display: none;"></section>
-    </main>
-
-    <footer class="bg-gray-100 py-6 mt-12">
-        <div class="container mx-auto text-center">
-            <p class="text-gray-700">&copy; 2025 Ajay Khanna. All rights reserved.</p>
-        </div>
-    </footer>
+<footer><div class="wrap">© 2026 Ajay Khanna. <a href="./">Back to the homepage</a></div></footer>
+<script>
+(function () {
+  const input = document.getElementById("tut-filter"), status = document.getElementById("tut-status");
+  const cards = [...document.querySelectorAll(".tut")];
+  input.addEventListener("input", () => {
+    const q = input.value.trim().toLowerCase();
+    let shown = 0;
+    cards.forEach((c) => { const hit = !q || c.textContent.toLowerCase().includes(q); c.hidden = !hit; if (hit) shown++; });
+    document.querySelectorAll("main section").forEach((s) => { s.hidden = !s.querySelector(".tut:not([hidden])"); });
+    status.textContent = q ? (shown ? shown + " of " + cards.length + " tutorials" : "No tutorials match. Try a shorter word.") : "";
+  });
+})();
+</script>
 </body>
 
 </html>
