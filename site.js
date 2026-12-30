@@ -159,3 +159,22 @@
     badge.textContent = "Citations: " + n; badge.hidden = n < 1;
   });
 })();
+
+// Floating quick actions button
+(function () {
+  const fab = document.getElementById("fab"), main = document.getElementById("fab-main");
+  const items = document.getElementById("fab-items"), connect = document.getElementById("fab-connect"), links = document.getElementById("fab-links");
+  if (!fab) return;
+  const show = (button, panel, on) => { panel.hidden = !on; button.setAttribute("aria-expanded", String(on)); };
+  const close = () => { show(main, items, false); show(connect, links, false); };
+  main.addEventListener("click", () => { if (items.hidden) show(main, items, true); else close(); });
+  connect.addEventListener("click", () => show(connect, links, links.hidden));
+  fab.addEventListener("click", (e) => {
+    const a = e.target.closest("a");
+    if (!a) return;
+    if (a.hasAttribute("data-top")) { e.preventDefault(); window.scrollTo({ top: 0 }); }
+    close();
+  });
+  document.addEventListener("click", (e) => { if (!fab.contains(e.target)) close(); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !items.hidden) { close(); main.focus(); } });
+})();

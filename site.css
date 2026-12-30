@@ -108,7 +108,28 @@ footer{border-top:1px solid var(--rule);padding:24px 0;color:var(--quiet);font-s
 .mapbtns button:hover{border-color:var(--blue)}
 summary{cursor:pointer;font-weight:600;color:var(--ink);margin-top:14px}
 .inst li{margin-top:8px;max-width:56em}
-.em{display:inline-block;text-decoration:none;margin-right:2px}
+.em{display:inline-block;text-decoration:none;margin-right:6px}
+
+/* Floating quick actions */
+.fab{position:fixed;right:24px;bottom:24px;z-index:1000}
+.fab svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.fab [hidden]{display:none}
+.fab-main,.fab-items>*{display:grid;place-items:center;border:0;border-radius:50%;cursor:pointer;padding:0}
+.fab-main{width:62px;height:62px;color:var(--white);background:linear-gradient(135deg,#2b45c4,#7359dd);box-shadow:0 6px 20px rgba(43,69,196,.4)}
+.fab-main svg{width:28px;height:28px;transition:transform .2s}
+.fab-main[aria-expanded=true] svg{transform:rotate(45deg)}
+.fab-items{position:absolute;right:4px;bottom:76px;display:grid;gap:12px}
+.fab-items>*{position:relative;width:54px;height:54px;color:var(--blue);background:var(--white);box-shadow:0 3px 14px rgba(23,25,59,.2)}
+.fab-items>*:hover,.fab-items>[aria-expanded=true]{background:var(--blue);color:var(--white)}
+.fab-items span{position:absolute;right:64px;padding:6px 12px;border-radius:6px;background:var(--ink);color:var(--white);font:600 .9375rem/1.3 var(--sans);white-space:nowrap;opacity:0;pointer-events:none}
+.fab-items>*:hover span,.fab-items>*:focus-visible span{opacity:1}
+.fab-links{position:absolute;right:72px;bottom:76px;background:var(--white);border-radius:14px;padding:8px;box-shadow:0 6px 24px rgba(23,25,59,.2)}
+.fab-links a{display:flex;align-items:center;gap:10px;padding:9px 14px;border-radius:8px;color:var(--ink);font-weight:600;text-decoration:none;white-space:nowrap}
+.fab-links a:hover{background:var(--blue-tint)}
+.fab-links svg{width:20px;height:20px;fill:currentColor;stroke:none}
+.fab-links:not([hidden])~.fab-items span{display:none}
+@media (hover:none){.fab-items span{opacity:1}}
+@media print{.fab{display:none}}
 
 @media (max-width:920px){
   .top,.story{grid-template-columns:minmax(0,1fr)}
@@ -123,5 +144,6 @@ summary{cursor:pointer;font-weight:600;color:var(--ink);margin-top:14px}
   .two,.job,.facts{grid-template-columns:minmax(0,1fr)}
   .facts{gap:2px}.facts dd{margin-bottom:14px}
   section{padding:44px 0}
+  .fab{right:16px;bottom:16px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
